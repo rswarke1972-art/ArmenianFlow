@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ArmenianFlow — Multiple-Choice Quiz</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="manifest" href="manifest.json">
+  <meta name="theme-color" content="#eab308">
+  <style>
+    .quiz-progress {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--text-secondary);
+      margin-bottom: 12px;
+    }
+    .quiz-options-grid {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+  </style>
+</head>
+
+<body>
+
+  <button class="back-btn" onclick="location.href='index.html'">← Back Dashboard</button>
+
+  <div class="container">
+    <div style="margin-bottom: 20px; text-align: left;">
+      <h1>Vocabulary & Script Quiz 🏆</h1>
+      <p>Challenge yourself and verify your Armenian pronunciation and translation recall.</p>
+    </div>
+
+    <!-- Active Quiz Card -->
+    <div class="glass-card" id="quizActiveBox">
+      <div class="quiz-progress">
+        <span id="questionNumDisplay">Question 1 of 10</span>
+        <span id="scoreDisplay">Score: 0</span>
+      </div>
+
+      <div class="progress-bar-container" style="margin-top: 0; margin-bottom: 20px;">
+        <div id="quizProgressBarFill" class="progress-bar-fill" style="width: 10%;"></div>
+      </div>
+
+      <!-- Question display area -->
+      <div class="quiz-question-box">
+        <span style="font-size: 13px; text-transform: uppercase; color: var(--text-secondary); margin-bottom: 8px; letter-spacing: 0.05em;" id="questionTypeLabel">Identify this Syllable</span>
+        <div id="questionText" class="quiz-question-symbol">Ա</div>
+        <button id="btnQuizSpeakQuestion" class="btn secondary-btn" style="width: auto; padding: 6px 12px; font-size: 13px; margin-top: 10px;"><span class="nav-icon">🔊</span> Pronounce</button>
+      </div>
+
+      <!-- Option buttons matrix -->
+      <div class="quiz-options-grid" id="quizOptionsGrid">
+        <button class="btn quiz-option-btn">Option A</button>
+        <button class="btn quiz-option-btn">Option B</button>
+        <button class="btn quiz-option-btn">Option C</button>
+        <button class="btn quiz-option-btn">Option D</button>
+      </div>
+
+      <!-- Action Panel -->
+      <div style="margin-top: 24px;">
+        <button id="btnQuizNext" class="btn" style="display: none;">Next Question →</button>
+      </div>
+    </div>
+
+    <!-- End Results Card -->
+    <div class="glass-card" id="quizResultBox" style="display: none; text-align: center; padding: 30px 20px;">
+      <span style="font-size: 64px; margin-bottom: 15px; display: block;" id="resultEmoji">🎉</span>
+      <h2 style="justify-content: center;" id="resultTitle">Quiz Finished!</h2>
+      <p style="font-size: 16px; margin-bottom: 20px;" id="resultScoreText">You scored 8 out of 10.</p>
+      
+      <div style="background: var(--bg-accent); padding: 15px; border-radius: var(--radius-md); margin-bottom: 25px; text-align: center; border-left: 2px solid var(--color-primary);">
+        <span style="font-size: 13px; color: var(--text-secondary); display: block; margin-bottom: 4px;">Personal High Score</span>
+        <span style="font-size: 24px; font-weight: 800; color: var(--color-primary);" id="quizHighScoreDisplay">0 / 10</span>
+      </div>
+
+      <div style="display: flex; gap: 10px;">
+        <button id="btnQuizRestart" class="btn" style="flex: 1;"><span class="nav-icon">🔄</span> Retake Quiz</button>
+        <button onclick="location.href='index.html'" class="btn secondary-btn" style="flex: 1;"><span class="nav-icon">🏠</span> Dashboard</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="progress.js"></script>
+  <script src="config.js"></script>
+  <script src="layout.js"></script>
+  <script src="quiz.js"></script>
+</body>
+</html>

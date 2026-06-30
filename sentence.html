@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ArmenianFlow — Sentence Builder</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="manifest" href="manifest.json">
+  <meta name="theme-color" content="#eab308">
+  <style>
+    .builder-nav {
+      display: flex;
+      gap: 10px;
+      margin-top: 15px;
+    }
+    .builder-nav button {
+      margin: 0;
+    }
+    .check-result-box {
+      font-size: 16px;
+      font-weight: bold;
+      margin-bottom: 16px;
+      min-height: 24px;
+      text-align: center;
+    }
+  </style>
+</head>
+
+<body>
+
+  <button class="back-btn" onclick="location.href='index.html'">← Back Dashboard</button>
+
+  <div class="container">
+    <div style="margin-bottom: 20px; text-align: left;">
+      <h1>Sentence Builder 🧩</h1>
+      <p>Translate the English sentence by selecting Armenian word tokens in the correct grammatical order.</p>
+    </div>
+
+    <!-- Tense Switcher -->
+    <div class="tense-selector">
+      <button id="tensePresent" class="btn tense-tab active">Present</button>
+      <button id="tensePast" class="btn tense-tab">Past</button>
+      <button id="tenseFuture" class="btn tense-tab">Future</button>
+    </div>
+
+    <!-- Main Workspace Card -->
+    <div class="sentence-box">
+      <h3 style="color: var(--color-secondary); font-size: 12px; text-transform: uppercase; margin-bottom: 6px; letter-spacing: 0.05em;">Translate this Sentence:</h3>
+      <h2 id="englishSentencePrompt" class="sentence-target">I eat bread</h2>
+
+      <!-- Assembled sentence drop zone -->
+      <h4 style="font-size: 11px; text-align: left; color: var(--text-secondary);">Your Translation:</h4>
+      <div id="selectedWordsZone" class="sentence-translation-container">
+        <span style="color: var(--text-secondary); font-size: 14px; font-style: italic;">Tap words below to assemble...</span>
+      </div>
+
+      <!-- Scrambled options bank -->
+      <h4 style="font-size: 11px; text-align: left; color: var(--text-secondary); margin-bottom: 8px;">Word Bank:</h4>
+      <div id="scrambledWordBank" class="sentence-options-container">
+        <!-- Word bank options loaded dynamically -->
+      </div>
+
+      <!-- Validation output -->
+      <div id="checkResult" class="check-result-box"></div>
+
+      <!-- Verification and Nav controls -->
+      <button id="btnCheckSentence" class="btn"><span class="nav-icon">👁️‍🗨️</span> Verify Translation</button>
+
+      <div class="builder-nav">
+        <button id="btnPrevSentence" class="btn btn-secondary" style="flex: 1;">← Previous</button>
+        <button id="btnNextSentence" class="btn btn-secondary" style="flex: 1;">Next →</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="progress.js"></script>
+  <script src="config.js"></script>
+  <script src="layout.js"></script>
+  <script src="sentence.js"></script>
+</body>
+</html>

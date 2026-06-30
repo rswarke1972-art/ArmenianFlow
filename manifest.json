@@ -1,0 +1,62 @@
+{
+  "name": "ArmenianFlow — Learn Armenian Alphabet",
+  "short_name": "ArmenianFlow",
+  "description": "Learn Armenian alphabet (vowels and consonants), vocabulary, calligraphy, and stories with interactive tools. Free offline-first language learning PWA.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0b0f19",
+  "theme_color": "#eab308",
+  "orientation": "portrait-primary",
+  "lang": "hy",
+  "categories": ["education", "language"],
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Alphabet Explorer",
+      "short_name": "Alphabet",
+      "description": "Learn Armenian letters",
+      "url": "./characters.html",
+      "icons": [{ "src": "icon-192.png", "sizes": "192x192" }]
+    },
+    {
+      "name": "Calligraphy Practice",
+      "short_name": "Calligraphy",
+      "description": "Practice writing Armenian letters",
+      "url": "./calligraphy.html",
+      "icons": [{ "src": "icon-192.png", "sizes": "192x192" }]
+    },
+    {
+      "name": "Stories",
+      "short_name": "Stories",
+      "description": "Read Armenian stories",
+      "url": "./stories.html",
+      "icons": [{ "src": "icon-192.png", "sizes": "192x192" }]
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ArmenianFlow — Alphabet Explorer Grid</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="manifest" href="manifest.json">
+  <meta name="theme-color" content="#eab308">
+</head>
+
+<body>
+
+  <button class="back-btn" onclick="location.href='index.html'">← Back Dashboard</button>
+
+  <div class="container">
+    <div style="margin-bottom: 20px; text-align: left;">
+      <h1>Alphabet Explorer Grid 🔤</h1>
+      <p>Click any letter card to listen to pronunciation, practice tracing strokes, and study context vocabulary examples.</p>
+    </div>
+
+    <!-- Filter Toolbar -->
+    <div class="glass-card" style="padding: 16px; margin-bottom: 15px;">
+      <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px;">
+        <div style="display: flex; flex-direction: column; gap: 4px; flex-grow: 1;">
+          <label style="font-size: 12px; font-weight: 600; color: var(--text-secondary);">Class Category:</label>
+          <div class="char-filter-tabs" id="categoryFilterContainer" style="margin: 0;">
+            <button class="filter-tab active" id="tabAll">All Letters</button>
+            <button class="filter-tab" id="tabVowel">Vowels</button>
+            <button class="filter-tab" id="tabConsonant">Consonants</button>
+          </div>
+        </div>
+
+        <div style="display: flex; flex-direction: column; gap: 4px; width: 120px; flex-shrink: 0;">
+          <label style="font-size: 12px; font-weight: 600; color: var(--text-secondary);">Case Mode:</label>
+          <select id="caseSelect">
+            <option value="both">Both (Ա ա)</option>
+            <option value="upper">Uppercase (Ա)</option>
+            <option value="lower">Lowercase (ա)</option>
+          </select>
+        </div>
+      </div>
+    </div>
+
+    <!-- Characters Grid -->
+    <div class="alphabet-grid" id="alphabetGrid">
+      <p style="grid-column: 1 / -1; text-align: center; color: var(--text-secondary);">Loading alphabet grid...</p>
+    </div>
+  </div>
+
+  <script src="progress.js"></script>
+  <script src="config.js"></script>
+  <script src="layout.js"></script>
+  <script src="characters.js"></script>
+</body>
+</html>

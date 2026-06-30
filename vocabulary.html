@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ArmenianFlow — Vocabulary Explorer</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="manifest" href="manifest.json">
+  <meta name="theme-color" content="#eab308">
+</head>
+
+<body>
+
+  <button class="back-btn" onclick="location.href='index.html'">← Back Dashboard</button>
+
+  <div class="container">
+    <div style="margin-bottom: 20px; text-align: left;">
+      <h1>Vocabulary Mastery 📚</h1>
+      <p>Explore your vocabulary retention. Words update automatically as you interact with stories and take quizzes.</p>
+    </div>
+
+    <!-- Stats Card -->
+    <div class="glass-card">
+      <h3>Vocabulary Statistics:</h3>
+      <div class="stats-grid" style="margin-top: 10px;">
+        <div class="stat-item">
+          <div id="vocabStatsTotal" class="stat-value">0</div>
+          <div class="stat-label">Total Words</div>
+        </div>
+        <div class="stat-item">
+          <div id="vocabStatsLearned" class="stat-value">0</div>
+          <div class="stat-label">Learned (XP)</div>
+        </div>
+        <div class="stat-item">
+          <div id="vocabStatsMastered" class="stat-value">0</div>
+          <div class="stat-label">Mastered</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Word Groups Container -->
+    <div id="vocabListContainer">
+      <p style="text-align: center; color: var(--text-secondary);">Loading vocabulary records...</p>
+    </div>
+  </div>
+
+  <script src="progress.js"></script>
+  <script src="config.js"></script>
+  <script src="layout.js"></script>
+
+  <script>
+    document.addEventListener("DOMContentLoaded", async () => {
+      // Load Database
+      const db = await fetchDatabase();
+      const container = document.getElementById("vocabListContainer");
+      
+      if (!db || !db.vocabulary) {
+        container.innerHTML = `<div class="glass-card" style="text-align:center; color:var(--color-danger);">Failed to load vocabulary list.</div>`;
+        return;
+      }
+
+      const words = db.vocabulary;
+      
+      // Calculate Stats
+      let totalCount = words.length;
+      let learnedCount = 0;
+      let masteredCount = 0;
+
+      // Group words by state: new, learning, known, mastered
+      const groups = {
+        mastered: [],
+        known: [],
+        learning: [],
+        new: []
+      };
+
+      words.forEach(item => {
+        const state = getWordMastery("Armenian", item.word);
+        groups[state].push(item);
+
+        if (state !== "new") learnedCount++;
+        if (state === "mastered") masteredCount++;
+      });
+
+      document.getElementById("vocabStatsTotal").innerText = totalCount;
+      document.getElementById("vocabStatsLearned").innerText = learnedCount;
+      document.getElementById("vocabStatsMastered").innerText = masteredCount;
+
+      container.innerHTML = "";
+
+      const groupTitles = {
+        mastered: "🏆 Mastered Words (Fully Retained)",
+        known: "🎓 Known Words (Learning Phase 2)",
+        learning: "🔥 Learning Words (Review Needed)",
+        new: "🔒 New / Locked Words"
+      };
+
+      const groupBadges = {
+        mastered: '<span class="vocab-status-badge badge-mastered">Mastered</span>',
+        known: '<span class="vocab-status-badge badge-known">Known</span>',
+        learning: '<span class="vocab-status-badge badge-learning">Learning</span>',
+        new: '<span class="vocab-status-badge badge-learning" style="background:rgba(148,163,184,0.15); color:var(--text-secondary);">New</span>'
+      };
+
+      // Render groups sequentially: mastered -> known -> learning -> new
+      ["mastered", "known", "learning", "new"].forEach(state => {
+        const list = groups[state];
+        if (list.length === 0) return;
+
+        const groupDiv = document.createElement("div");
+        groupDiv.className = "vocab-list-group";
+        
+        groupDiv.innerHTML = `
+          <div class="vocab-group-title">${groupTitles[state]} (${list.length})</div>
+          <div class="vocab-items" id="group_list_${state}"></div>
+        `;
+        
+        container.appendChild(groupDiv);
+        
+        const itemsDiv = document.getElementById(`group_list_${state}`);
+        
+        list.forEach(wordObj => {
+          const itemCard = document.createElement("div");
+          itemCard.className = "vocab-item-card";
+          itemCard.style.cursor = "pointer";
+          
+          itemCard.innerHTML = `
+            <div class="vocab-word-section">
+              <span class="vocab-word-arm">${wordObj.word}</span>
+              <span class="vocab-word-sound">(${wordObj.sound})</span>
+            </div>
+            <div style="display:flex; align-items:center; gap:12px;">
+              <span class="vocab-word-meaning">${wordObj.meaning}</span>
+              ${groupBadges[state]}
+            </div>
+          `;
+
+          // Tap to pronounce word
+          itemCard.onclick = () => {
+            speakArmenian(wordObj.word, wordObj.sound);
+          };
+
+          itemsDiv.appendChild(itemCard);
+        });
+      });
+
+      if (container.children.length === 0) {
+        container.innerHTML = `<p style="text-align:center; color:var(--text-secondary);">No vocabulary words found.</p>`;
+      }
+    });
+  </script>
+</body>
+</html>

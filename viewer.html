@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ArmenianFlow — Alphabet Tracing Workspace</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="manifest" href="manifest.json">
+  <meta name="theme-color" content="#eab308">
+  <style>
+    .brush-color-picker {
+      display: flex;
+      justify-content: center;
+      gap: 12px;
+      margin: 10px 0;
+    }
+    .color-dot {
+      width: 24px;
+      height: 24px;
+      border-radius: 50%;
+      cursor: pointer;
+      border: 2px solid transparent;
+      transition: transform var(--transition-fast);
+    }
+    .color-dot:hover {
+      transform: scale(1.15);
+    }
+    .color-dot.selected {
+      border-color: var(--text-primary);
+      box-shadow: 0 0 8px currentColor;
+    }
+    .case-toggle-bar {
+      display: flex;
+      gap: 8px;
+      margin-top: 10px;
+      justify-content: center;
+    }
+    .case-toggle-btn {
+      padding: 6px 14px;
+      font-size: 13px;
+      width: auto;
+      margin: 0;
+      background: var(--bg-accent);
+      color: var(--text-secondary);
+      border: 1px solid var(--border-color);
+    }
+    .case-toggle-btn.active {
+      background: var(--color-primary);
+      color: #0b0f19;
+      border-color: var(--color-primary);
+    }
+  </style>
+</head>
+
+<body>
+
+  <button class="back-btn" onclick="location.href='characters.html'">← Back Grid</button>
+
+  <div class="container">
+    <!-- Main Tracing Card -->
+    <div class="glass-card">
+      <!-- Sequential Navigation Header -->
+      <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 20px; border-bottom: 1px solid var(--border-color); padding-bottom: 12px;">
+        <button id="btnPrevChar" class="btn btn-secondary" style="width: auto; padding: 8px 16px; margin: 0;">← Prev</button>
+        <span id="charCounterDisplay" style="font-size: 13px; font-weight: 600; color: var(--text-secondary);">Letter 1 of 39</span>
+        <button id="btnNextChar" class="btn btn-secondary" style="width: auto; padding: 8px 16px; margin: 0;">Next →</button>
+      </div>
+
+      <!-- Character Info Display -->
+      <div class="viewer-header-info">
+        <div id="charDisplay" class="viewer-huge-char">Ա</div>
+        <div class="viewer-details">
+          <h2 id="nameDisplay" style="color: var(--color-primary);">Ayb (a)</h2>
+          <p id="categoryDisplay" style="font-size: 13px; color: var(--text-secondary); margin-top: 4px;">Vowel Classification</p>
+          <div class="case-toggle-bar">
+            <button id="btnCaseUpper" class="btn case-toggle-btn active">Upper (Ա)</button>
+            <button id="btnCaseLower" class="btn case-toggle-btn">Lower (ա)</button>
+          </div>
+        </div>
+        <button id="btnSpeakChar" class="btn" style="width: auto; height: 50px; border-radius: 50%; padding: 0 15px; margin: 0;">🔊</button>
+      </div>
+
+      <!-- Canvas Tracing Workspace -->
+      <h2 style="font-size: 16px; justify-content: center; margin-bottom: 8px;">✍️ Trace the Character</h2>
+      
+      <div class="canvas-wrapper" id="canvasFrame">
+        <div class="tracing-guide" id="canvasGuidance">Ա</div>
+        <canvas id="tracingCanvas" width="380" height="380"></canvas>
+      </div>
+
+      <!-- Brush Custom Color Selector -->
+      <div class="brush-color-picker">
+        <div class="color-dot selected" data-color="#eab308" style="background-color: #eab308; color: rgba(234, 179, 8, 0.4);"></div>
+        <div class="color-dot" data-color="#f43f5e" style="background-color: #f43f5e; color: rgba(244, 63, 94, 0.4);"></div>
+        <div class="color-dot" data-color="#3b82f6" style="background-color: #3b82f6; color: rgba(59, 130, 246, 0.4);"></div>
+        <div class="color-dot" data-color="#10b981" style="background-color: #10b981; color: rgba(16, 185, 129, 0.4);"></div>
+        <div class="color-dot" data-color="#f8fafc" style="background-color: #f8fafc; color: rgba(248, 250, 252, 0.4);"></div>
+      </div>
+
+      <div class="canvas-controls">
+        <button id="btnClearCanvas" class="btn btn-secondary"><span class="nav-icon">🧹</span> Clear Drawing</button>
+        <button id="btnResetGuide" class="btn"><span class="nav-icon">🔄</span> Redraw Outline</button>
+      </div>
+
+      <!-- Word Example Container -->
+      <div class="glass-card" style="background: var(--bg-accent); padding: 15px; margin: 20px 0 0 0; text-align: left; cursor: pointer;" id="exampleCard">
+        <h4 style="font-size: 12px; text-transform: uppercase; color: var(--color-secondary); margin-bottom: 6px; letter-spacing: 0.05em;">Vocabulary Example (Tap to Hear)</h4>
+        <div style="display: flex; justify-content: space-between; align-items: center;">
+          <div>
+            <span id="exampleWord" class="arm-text" style="font-size: 24px; color: var(--text-primary);">արև</span>
+            <span id="exampleTranslit" style="font-size: 14px; color: var(--text-secondary); margin-left: 8px;">(arev)</span>
+          </div>
+          <span id="exampleMeaning" style="font-size: 15px; font-weight: 600; color: var(--text-primary);">sun</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="progress.js"></script>
+  <script src="config.js"></script>
+  <script src="layout.js"></script>
+
+  <script>
+    let charactersData = [];
+    let currentIndex = 0;
+    let drawingCase = "upper"; // 'upper' or 'lower'
+    
+    // Canvas details
+    let canvas, ctx;
+    let drawing = false;
+    let brushColor = "#eab308"; // Default Armenian Gold
+    
+    document.addEventListener("DOMContentLoaded", async () => {
+      // 1. Load database
+      const db = await fetchDatabase();
+      if (!db || !db.characters || db.characters.length === 0) {
+        console.error("No characters data loaded in viewer");
+        return;
+      }
+      charactersData = db.characters;
+
+      // 2. Resolve index
+      const savedIndex = localStorage.getItem("lastIndex");
+      if (savedIndex !== null) {
+        currentIndex = parseInt(savedIndex);
+      } else {
+        const charObj = JSON.parse(localStorage.getItem("character"));
+        if (charObj) {
+          const idx = charactersData.findIndex(c => c.char_upper === charObj.char_upper);
+          currentIndex = idx >= 0 ? idx : 0;
+        } else {
+          currentIndex = 0;
+        }
+      }
+
+      // 3. Load active character elements
+      loadActiveCharacter();
+
+      // 4. Initialize canvas & handlers
+      initCanvas();
+      initControls();
+    });
+
+    function loadActiveCharacter() {
+      if (currentIndex < 0 || currentIndex >= charactersData.length) {
+        currentIndex = 0;
+      }
+
+      const charObj = charactersData[currentIndex];
+      if (!charObj) return;
+
+      // Mark visited (progress)
+      localStorage.setItem(`visited_armenian_${charObj.char_upper}`, "true");
+      localStorage.setItem("lastIndex", currentIndex);
+      localStorage.setItem("character", JSON.stringify({
+        char_upper: charObj.char_upper,
+        char_lower: charObj.char_lower,
+        sound: charObj.sound,
+        name: charObj.name,
+        example: charObj.examples.full.word,
+        meaning: charObj.examples.full.meaning,
+        transliteration: charObj.examples.full.transliteration
+      }));
+
+      // Check badges
+      checkAndUnlockBadges();
+
+      // Render UI labels
+      updateDisplayValues(charObj);
+
+      // Play vocal audio automatically
+      speakArmenian(charObj.char_lower, charObj.name);
+
+      // Clear tracing workspace
+      clearCanvas();
+    }
+
+    function updateDisplayValues(charObj) {
+      const glyph = drawingCase === "upper" ? charObj.char_upper : charObj.char_lower;
+      
+      document.getElementById("charDisplay").innerText = glyph;
+      document.getElementById("canvasGuidance").innerText = glyph;
+      document.getElementById("nameDisplay").innerText = `${charObj.name} (${charObj.sound})`;
+      document.getElementById("categoryDisplay").innerText = `${charObj.category} Classification`;
+      document.getElementById("charCounterDisplay").innerText = `Letter ${currentIndex + 1} of ${charactersData.length}`;
+
+      const ex = charObj.examples.full;
+      document.getElementById("exampleWord").innerText = ex.word;
+      document.getElementById("exampleTranslit").innerText = `(${ex.transliteration})`;
+      document.getElementById("exampleMeaning").innerText = ex.meaning;
+    }
+
+    function navigate(offset) {
+      currentIndex = (currentIndex + offset + charactersData.length) % charactersData.length;
+      loadActiveCharacter();
+    }
+
+    function initControls() {
+      document.getElementById("btnPrevChar").onclick = () => navigate(-1);
+      document.getElementById("btnNextChar").onclick = () => navigate(1);
+
+      document.getElementById("btnSpeakChar").onclick = () => {
+        const charObj = charactersData[currentIndex];
+        if (charObj) {
+          speakArmenian(charObj.char_lower, charObj.name);
+        }
+      };
+
+      document.getElementById("exampleCard").onclick = () => {
+        const charObj = charactersData[currentIndex];
+        if (charObj) {
+          speakArmenian(charObj.examples.full.word, charObj.examples.full.transliteration);
+        }
+      };
+
+      document.getElementById("btnClearCanvas").onclick = () => clearCanvas();
+      
+      document.getElementById("btnResetGuide").onclick = () => {
+        clearCanvas();
+        const guide = document.getElementById("canvasGuidance");
+        if (guide) {
+          guide.style.transition = "opacity 0.15s ease";
+          guide.style.opacity = "0.45";
+          setTimeout(() => {
+            guide.style.opacity = "0.05";
+          }, 200);
+        }
+      };
+
+      // Case Toggle button listeners
+      const btnUpper = document.getElementById("btnCaseUpper");
+      const btnLower = document.getElementById("btnCaseLower");
+
+      btnUpper.onclick = () => {
+        btnLower.classList.remove("active");
+        btnUpper.classList.add("active");
+        drawingCase = "upper";
+        const charObj = charactersData[currentIndex];
+        if (charObj) updateDisplayValues(charObj);
+        clearCanvas();
+      };
+
+      btnLower.onclick = () => {
+        btnUpper.classList.remove("active");
+        btnLower.classList.add("active");
+        drawingCase = "lower";
+        const charObj = charactersData[currentIndex];
+        if (charObj) updateDisplayValues(charObj);
+        clearCanvas();
+      };
+
+      // Color picker dots
+      const dots = document.querySelectorAll(".color-dot");
+      dots.forEach(dot => {
+        dot.onclick = () => {
+          dots.forEach(d => d.classList.remove("selected"));
+          dot.classList.add("selected");
+          brushColor = dot.getAttribute("data-color");
+          if (ctx) ctx.strokeStyle = brushColor;
+        };
+      });
+    }
+
+    // Canvas functions
+    function initCanvas() {
+      canvas = document.getElementById("tracingCanvas");
+      if (!canvas) return;
+      ctx = canvas.getContext("2d");
+
+      adjustCanvasResolution();
+      window.addEventListener("resize", adjustCanvasResolution);
+
+      applyBrushSettings();
+
+      // Mouse bindings
+      canvas.addEventListener("mousedown", startDrawing);
+      canvas.addEventListener("mousemove", draw);
+      canvas.addEventListener("mouseup", stopDrawing);
+      canvas.addEventListener("mouseleave", stopDrawing);
+
+      // Touch bindings for mobile support
+      canvas.addEventListener("touchstart", (e) => {
+        if (e.touches.length === 1) {
+          const touch = e.touches[0];
+          const mouseEvent = new MouseEvent("mousedown", {
+            clientX: touch.clientX,
+            clientY: touch.clientY
+          });
+          canvas.dispatchEvent(mouseEvent);
+        }
+      }, { passive: false });
+
+      canvas.addEventListener("touchmove", (e) => {
+        e.preventDefault(); // Lock mobile body scrolling
+        if (e.touches.length === 1) {
+          const touch = e.touches[0];
+          const mouseEvent = new MouseEvent("mousemove", {
+            clientX: touch.clientX,
+            clientY: touch.clientY
+          });
+          canvas.dispatchEvent(mouseEvent);
+        }
+      }, { passive: false });
+
+      canvas.addEventListener("touchend", () => {
+        const mouseEvent = new MouseEvent("mouseup", {});
+        canvas.dispatchEvent(mouseEvent);
+      }, { passive: false });
+    }
+
+    function adjustCanvasResolution() {
+      if (!canvas) return;
+      const frame = document.getElementById("canvasFrame");
+      if (!frame) return;
+
+      const rect = frame.getBoundingClientRect();
+      canvas.width = rect.width;
+      canvas.height = rect.height;
+
+      applyBrushSettings();
+    }
+
+    function applyBrushSettings() {
+      if (!ctx) return;
+      ctx.strokeStyle = brushColor;
+      ctx.lineWidth = 14;
+      ctx.lineCap = "round";
+      ctx.lineJoin = "round";
+    }
+
+    function getMousePos(e) {
+      const rect = canvas.getBoundingClientRect();
+      const clientX = e.clientX || (e.touches && e.touches[0].clientX);
+      const clientY = e.clientY || (e.touches && e.touches[0].clientY);
+      return {
+        x: (clientX - rect.left) * (canvas.width / rect.width),
+        y: (clientY - rect.top) * (canvas.height / rect.height)
+      };
+    }
+
+    function startDrawing(e) {
+      drawing = true;
+      const pos = getMousePos(e);
+      ctx.beginPath();
+      ctx.moveTo(pos.x, pos.y);
+      document.getElementById("canvasFrame").classList.add("active-drawing");
+    }
+
+    function draw(e) {
+      if (!drawing) return;
+      const pos = getMousePos(e);
+      ctx.lineTo(pos.x, pos.y);
+      ctx.stroke();
+    }
+
+    function stopDrawing() {
+      if (drawing) {
+        drawing = false;
+        ctx.closePath();
+        document.getElementById("canvasFrame").classList.remove("active-drawing");
+      }
+    }
+
+    function clearCanvas() {
+      if (ctx && canvas) {
+        ctx.clearRect(0, 0, canvas.width, canvas.height);
+      }
+    }
+  </script>
+</body>
+</html>

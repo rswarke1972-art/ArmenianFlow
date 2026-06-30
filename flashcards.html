@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ArmenianFlow — Spaced Repetition Flashcards</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="manifest" href="manifest.json">
+  <meta name="theme-color" content="#eab308">
+  <style>
+    .due-counter-bar {
+      padding: 12px 20px;
+      margin-bottom: 15px;
+      display: flex;
+      justify-content: space-between;
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--text-secondary);
+    }
+  </style>
+</head>
+
+<body>
+
+  <button class="back-btn" onclick="location.href='index.html'">← Back Dashboard</button>
+
+  <div class="container">
+    <div style="margin-bottom: 20px; text-align: left;">
+      <h1>SRS Spaced Repetition 🎴</h1>
+      <p>Retain characters forever using the scientifically optimized SM-2 memory algorithm.</p>
+    </div>
+
+    <!-- Review Status Indicator -->
+    <div class="glass-card due-counter-bar">
+      <span id="dueCounterDisplay">Due today: 0 cards</span>
+      <span id="cardStatusDisplay" style="color: var(--color-primary);">Practice Session</span>
+    </div>
+
+    <!-- Flip Flashcard Container -->
+    <div class="flashcard-outer" id="flashcardBox">
+      <div class="flashcard-inner">
+        <!-- Front Side -->
+        <div class="card-face card-front">
+          <div id="cardCharDisplay" class="card-glyph">Ա ա</div>
+          <span class="card-hint">Tap to reveal sound</span>
+        </div>
+        <!-- Back Side -->
+        <div class="card-face card-back">
+          <div id="cardSoundDisplay" class="card-glyph" style="font-size: 40px; margin-bottom: 10px;">Ayb (a)</div>
+          <p id="cardFamilyDisplay" style="font-size: 13px; color: var(--text-secondary); margin-bottom: 20px;">Vowel Classification</p>
+          
+          <div style="background: var(--bg-accent); padding: 10px 16px; border-radius: var(--radius-md); text-align: left; width: 100%; margin-bottom: 20px; border-left: 2px solid var(--color-primary);">
+            <p style="font-size: 11px; color: var(--color-primary); margin-bottom: 4px; font-weight: bold; text-transform: uppercase;">Example Word</p>
+            <span id="cardExampleWord" class="arm-text" style="font-size: 20px; color: var(--text-primary);">արև</span>
+            <span id="cardExampleTranslit" style="font-size: 13px; color: var(--text-secondary); margin-left: 6px;">(arev)</span>
+            <div id="cardExampleMeaning" style="font-size: 14px; font-weight: 600; color: var(--text-primary); margin-top: 2px;">sun</div>
+          </div>
+          
+          <span style="font-size: 11px; color: var(--text-secondary);">Rate your recall difficulty below:</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- SRS Feedback Buttons (Hidden when showing front side) -->
+    <div id="srsButtonPanel" style="display: none; animation: slideUp 0.3s ease;">
+      <div class="srs-buttons">
+        <button id="srsAgain" class="btn srs-btn srs-weak">Again<br><span style="font-size: 9px; font-weight: normal;">(1d)</span></button>
+        <button id="srsHard" class="btn srs-btn srs-medium">Hard<br><span style="font-size: 9px; font-weight: normal;">(1d)</span></button>
+        <button id="srsGood" class="btn srs-btn srs-strong">Good<br><span style="font-size: 9px; font-weight: normal;">(6d)</span></button>
+        <button id="srsEasy" class="btn srs-btn">Easy<br><span style="font-size: 9px; font-weight: normal;">(15d)</span></button>
+      </div>
+    </div>
+
+    <!-- Empty Session Screen -->
+    <div class="glass-card" id="emptySessionBox" style="display: none; text-align: center; padding: 40px 20px;">
+      <span style="font-size: 64px; margin-bottom: 16px; display: block;">🎉</span>
+      <h2 style="justify-content: center;">All Caught Up!</h2>
+      <p style="margin-bottom: 24px;">No due cards left to review today. Keep up the amazing work!</p>
+      <button id="btnReviewAll" class="btn"><span class="nav-icon">🔄</span> Review Characters Anyway</button>
+    </div>
+  </div>
+
+  <script src="progress.js"></script>
+  <script src="config.js"></script>
+  <script src="layout.js"></script>
+  <script src="flashcards.js"></script>
+</body>
+</html>

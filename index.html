@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ArmenianFlow — Learn Armenian Script & Culture</title>
+  <meta name="description" content="Master the Armenian alphabet, vocabulary, calligraphy, and read interactive cultural stories with a modern spaced-repetition PWA.">
+  <link rel="stylesheet" href="style.css">
+  <link rel="manifest" href="manifest.json">
+  <meta name="theme-color" content="#eab308">
+  <link rel="icon" type="image/png" sizes="192x192" href="icon-192.png">
+  <link rel="icon" type="image/png" sizes="512x512" href="icon-512.png">
+  <link rel="apple-touch-icon" href="icon-192.png">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="ArmenianFlow">
+</head>
+
+<body>
+
+  <!-- PWA Install Banner -->
+  <div id="installBanner" class="install-banner">
+    <div class="install-content">
+      <span class="install-icon">📱</span>
+      <div class="install-info">
+        <h4>Install ArmenianFlow</h4>
+        <p>Learn Armenian offline on your homescreen</p>
+      </div>
+    </div>
+    <div class="install-actions">
+      <button id="btnInstall" class="btn primary-mini-btn">Install</button>
+      <button id="btnDismissInstall" class="btn secondary-btn" style="padding:6px 12px; font-size:12px;">Close</button>
+    </div>
+  </div>
+
+  <!-- Online/Offline Status Indicator -->
+  <div id="connectionStatus" class="status-indicator">
+    <span class="status-dot"></span>
+    <span id="statusText">Online Mode</span>
+  </div>
+
+  <div class="container">
+    <div style="text-align: center; margin-bottom: 24px;">
+      <h1>ArmenianFlow 🇦🇲</h1>
+      <p>Master Armenian Alphabet, Vocabulary & Culture</p>
+    </div>
+
+    <!-- Streak & Overall Mastery Progress Card -->
+    <div class="glass-card">
+      <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 12px;">
+        <h2 style="margin: 0; font-size: 18px;">🔥 Daily Streak</h2>
+        <span id="streakDisplay" style="font-size: 18px; font-weight: 800; color: var(--color-primary);">1 Day</span>
+      </div>
+      
+      <div style="margin-top: 20px;">
+        <div style="display: flex; justify-content: space-between; font-size: 13px; font-weight: 600; color: var(--text-secondary);">
+          <span>Overall Mastery Progress</span>
+          <span id="progressPercent">0%</span>
+        </div>
+        <div class="progress-bar-container">
+          <div id="progressBarFill" class="progress-bar-fill"></div>
+        </div>
+      </div>
+
+      <div class="stats-grid">
+        <div class="stat-item">
+          <div id="statChars" class="stat-value">0/39</div>
+          <div class="stat-label">Letters Visited</div>
+        </div>
+        <div class="stat-item">
+          <div id="statVocab" class="stat-value">0/50</div>
+          <div class="stat-label">Words Learned</div>
+        </div>
+        <div class="stat-item">
+          <div id="statStories" class="stat-value">0/15</div>
+          <div class="stat-label">Stories Read</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Daily Armenian Challenge Card -->
+    <div class="glass-card" id="dailyChallengeCard">
+      <h2>Daily Alphabet Challenge 🌟</h2>
+      <p style="font-size: 13px; margin-bottom: 12px;">Trace, hear, and study today's deterministic letter. Tap the letter block to hear pronunciation.</p>
+      
+      <div class="daily-challenge-box">
+        <div id="challengeSymbol" class="challenge-symbol">Ա ա</div>
+        <div class="challenge-details">
+          <h4 id="challengeName" style="font-size: 20px; font-weight: 700; color: var(--color-primary);">Ayb (a)</h4>
+          <p><strong>Example Word:</strong> <span id="challengeWord" class="arm-text" style="font-size: 16px;">արև</span> (<span id="challengeWordTranslit">arev</span>)</p>
+          <p><strong>Meaning:</strong> <span id="challengeMeaning" style="color: var(--text-primary); font-weight: 500;">sun</span></p>
+        </div>
+      </div>
+
+      <div class="challenge-actions">
+        <button id="btnChallengeSpeak" class="btn" style="flex: 1;"><span class="nav-icon">🔊</span> Speak</button>
+        <button id="btnChallengeTrace" class="btn btn-secondary" style="flex: 1;"><span class="nav-icon">✍️</span> Trace</button>
+        <button id="btnChallengeReveal" class="btn btn-accent" style="flex: 1;"><span class="nav-icon">👁️</span> Reveal</button>
+      </div>
+    </div>
+
+    <!-- Category Mastery View Card -->
+    <div class="glass-card">
+      <h2>Alphabet Completion Tracker 🔤</h2>
+      <p style="font-size: 13px; margin-bottom: 12px;">Track your letter mastery progress divided by vowel and consonant classifications.</p>
+      <div id="categoryChecklist" class="family-checklist">
+        <p style="grid-column: 1 / -1; text-align: center;">Loading category metrics...</p>
+      </div>
+    </div>
+
+    <!-- Main Navigation Menu List -->
+    <div class="menu-btn-list" style="margin-bottom: 30px;">
+      <button onclick="location.href='characters.html'"><span class="nav-icon">🔤</span> Alphabet Explorer Grid</button>
+      <button onclick="location.href='calligraphy.html'"><span class="nav-icon">✍️</span> Calligraphy Practice</button>
+      <button onclick="location.href='sentence.html'"><span class="nav-icon">🧩</span> Sentence Builder</button>
+      <button onclick="location.href='flashcards.html'"><span class="nav-icon">🎴</span> SRS Spaced Repetition</button>
+      <button onclick="location.href='quiz.html'"><span class="nav-icon">🏆</span> Multiple-Choice Quiz</button>
+      <button onclick="location.href='stories.html'"><span class="nav-icon">📖</span> Interactive Stories</button>
+      <button onclick="location.href='vocabulary.html'"><span class="nav-icon">📚</span> Vocabulary Mastery</button>
+      <button onclick="location.href='contact.html'" class="secondary-btn"><span class="nav-icon">📩</span> Send Feedback</button>
+    </div>
+  </div>
+
+  <!-- Loading dependencies -->
+  <script src="progress.js"></script>
+  <script src="config.js"></script>
+  <script src="layout.js"></script>
+
+  <script>
+    document.addEventListener("DOMContentLoaded", async () => {
+      // 1. Fetch Database
+      const db = await fetchDatabase();
+      if (!db || !db.characters) return;
+
+      // 2. Setup install prompt details
+      setupInstallPrompt();
+
+      // 3. Update connection status
+      window.addEventListener("online", updateConnectionStatus);
+      window.addEventListener("offline", updateConnectionStatus);
+      updateConnectionStatus();
+
+      // 4. Update Streak Display
+      const streak = getStreakCount();
+      document.getElementById("streakDisplay").innerText = `${streak} Day${streak > 1 ? 's' : ''} 🔥`;
+
+      // 5. Compute progress and statistics
+      const stats = await getLanguageProgress("Armenian", db);
+      document.getElementById("progressPercent").innerText = stats.overallPct + "%";
+      document.getElementById("progressBarFill").style.width = stats.overallPct + "%";
+      document.getElementById("statChars").innerText = `${stats.visitedChars}/${stats.totalChars}`;
+      document.getElementById("statVocab").innerText = `${stats.learnedWords}/${stats.totalWords}`;
+      document.getElementById("statStories").innerText = `${stats.completedStories}/${stats.totalStories}`;
+
+      // 6. Setup Daily Letter Challenge
+      const chars = db.characters;
+      const dayOfYear = Math.floor((new Date() - new Date(new Date().getFullYear(), 0, 0)) / 86400000);
+      const todayChar = chars[dayOfYear % chars.length];
+
+      const symbolDiv = document.getElementById("challengeSymbol");
+      const nameDiv = document.getElementById("challengeName");
+      const wordSpan = document.getElementById("challengeWord");
+      const wordTranslitSpan = document.getElementById("challengeWordTranslit");
+      const meaningSpan = document.getElementById("challengeMeaning");
+
+      symbolDiv.innerText = `${todayChar.char_upper} ${todayChar.char_lower}`;
+      nameDiv.innerText = `${todayChar.name} (${todayChar.sound})`;
+
+      const ex = todayChar.examples.full;
+      wordSpan.innerText = ex.word;
+      wordTranslitSpan.innerText = ex.transliteration;
+      meaningSpan.innerText = ex.meaning;
+
+      // TTS audio triggers
+      document.getElementById("btnChallengeSpeak").onclick = () => {
+        speakArmenian(todayChar.char_lower, todayChar.name);
+      };
+
+      symbolDiv.onclick = () => {
+        speakArmenian(ex.word, ex.transliteration);
+      };
+
+      // Navigate to trace character
+      document.getElementById("btnChallengeTrace").onclick = () => {
+        localStorage.setItem("character", JSON.stringify({
+          char_upper: todayChar.char_upper,
+          char_lower: todayChar.char_lower,
+          sound: todayChar.sound,
+          name: todayChar.name,
+          example: ex.word,
+          meaning: ex.meaning,
+          transliteration: ex.transliteration
+        }));
+        
+        const idx = chars.findIndex(c => c.char_upper === todayChar.char_upper);
+        localStorage.setItem("lastIndex", idx >= 0 ? idx : 0);
+        localStorage.setItem("visited_armenian_" + todayChar.char_upper, "true");
+        window.location.href = "viewer.html";
+      };
+
+      // Reveal hidden translations
+      let isRevealed = false;
+      const revealBtn = document.getElementById("btnChallengeReveal");
+      
+      const toggleReveal = (state) => {
+        isRevealed = state;
+        const filterVal = isRevealed ? "none" : "blur(5px)";
+        wordSpan.style.filter = filterVal;
+        wordTranslitSpan.style.filter = filterVal;
+        meaningSpan.style.filter = filterVal;
+        revealBtn.innerHTML = isRevealed ? '<span class="nav-icon">👁️‍QN</span> Hide' : '<span class="nav-icon">👁️</span> Reveal';
+      };
+
+      // Apply initial blur
+      toggleReveal(false);
+
+      revealBtn.onclick = () => {
+        toggleReveal(!isRevealed);
+      };
+
+      // 7. Render Vowel/Consonant Classification Progress
+      const categories = { Vowel: [], Consonant: [] };
+      chars.forEach(c => {
+        if (categories[c.category]) {
+          categories[c.category].push(c);
+        } else {
+          categories["Consonant"].push(c); // fallback
+        }
+      });
+
+      const checklistContainer = document.getElementById("categoryChecklist");
+      checklistContainer.innerHTML = "";
+
+      Object.keys(categories).forEach(catName => {
+        const list = categories[catName];
+        let visitedCount = 0;
+        list.forEach(c => {
+          if (localStorage.getItem("visited_armenian_" + c.char_upper) === "true") {
+            visitedCount++;
+          }
+        });
+
+        const pct = Math.round((visitedCount / list.length) * 100);
+        const isDone = pct === 100;
+        const displayPct = isDone ? "✓" : `${pct}%`;
+
+        const checkItem = document.createElement("div");
+        checkItem.className = "family-check-item";
+        if (isDone) checkItem.classList.add("completed");
+
+        checkItem.innerHTML = `
+          <div class="family-check-label">
+            <span class="family-check-symbol">${catName[0]}</span>
+            <span>${catName}s</span>
+          </div>
+          <span class="family-check-pct ${isDone ? 'done' : ''}">${displayPct}</span>
+        `;
+
+        checkItem.style.cursor = "pointer";
+        checkItem.onclick = () => {
+          localStorage.setItem("selected_category_filter", catName);
+          window.location.href = "characters.html";
+        };
+
+        checklistContainer.appendChild(checkItem);
+      });
+    });
+
+    // PWA installation helper
+    let deferredPrompt;
+    function setupInstallPrompt() {
+      const banner = document.getElementById("installBanner");
+      const installBtn = document.getElementById("btnInstall");
+      const dismissBtn = document.getElementById("btnDismissInstall");
+
+      window.addEventListener("beforeinstallprompt", (e) => {
+        e.preventDefault();
+        deferredPrompt = e;
+        banner.style.display = "flex";
+      });
+
+      installBtn.addEventListener("click", async () => {
+        if (!deferredPrompt) return;
+        deferredPrompt.prompt();
+        const { outcome } = await deferredPrompt.userChoice;
+        console.log(`User response to install banner: ${outcome}`);
+        deferredPrompt = null;
+        banner.style.display = "none";
+      });
+
+      dismissBtn.addEventListener("click", () => {
+        banner.style.display = "none";
+      });
+    }
+
+    // Connection indicator update
+    function updateConnectionStatus() {
+      const indicator = document.getElementById("connectionStatus");
+      const text = document.getElementById("statusText");
+      if (navigator.onLine) {
+        indicator.className = "status-indicator";
+        text.innerText = "Online Mode";
+      } else {
+        indicator.className = "status-indicator offline";
+        text.innerText = "Offline Mode Active";
+      }
+    }
+  </script>
+</body>
+</html>

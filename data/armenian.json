@@ -1,0 +1,4196 @@
+{
+  "language": "Armenian",
+  "characters": [
+    {
+      "char_upper": "Ա",
+      "char_lower": "ա",
+      "name": "Ayb",
+      "sound": "a",
+      "category": "Vowel",
+      "pronunciation": "[ɑ]",
+      "examples": {
+        "full": {
+          "word": "արև",
+          "transliteration": "arev",
+          "meaning": "sun"
+        }
+      }
+    },
+    {
+      "char_upper": "Բ",
+      "char_lower": "բ",
+      "name": "Ben",
+      "sound": "b",
+      "category": "Consonant",
+      "pronunciation": "[b]",
+      "examples": {
+        "full": {
+          "word": "բարև",
+          "transliteration": "barev",
+          "meaning": "hello"
+        }
+      }
+    },
+    {
+      "char_upper": "Գ",
+      "char_lower": "գ",
+      "name": "Gim",
+      "sound": "g",
+      "category": "Consonant",
+      "pronunciation": "[g]",
+      "examples": {
+        "full": {
+          "word": "գիրք",
+          "transliteration": "girk",
+          "meaning": "book"
+        }
+      }
+    },
+    {
+      "char_upper": "Դ",
+      "char_lower": "դ",
+      "name": "Da",
+      "sound": "d",
+      "category": "Consonant",
+      "pronunciation": "[d]",
+      "examples": {
+        "full": {
+          "word": "դուռ",
+          "transliteration": "dur",
+          "meaning": "door"
+        }
+      }
+    },
+    {
+      "char_upper": "Ե",
+      "char_lower": "ե",
+      "name": "Yech",
+      "sound": "e/ye",
+      "category": "Vowel",
+      "pronunciation": "[ɛ/jɛ]",
+      "examples": {
+        "full": {
+          "word": "երկիր",
+          "transliteration": "yerkir",
+          "meaning": "land / world"
+        }
+      }
+    },
+    {
+      "char_upper": "Զ",
+      "char_lower": "զ",
+      "name": "Za",
+      "sound": "z",
+      "category": "Consonant",
+      "pronunciation": "[z]",
+      "examples": {
+        "full": {
+          "word": "զանգ",
+          "transliteration": "zang",
+          "meaning": "bell"
+        }
+      }
+    },
+    {
+      "char_upper": "Է",
+      "char_lower": "է",
+      "name": "E",
+      "sound": "e",
+      "category": "Vowel",
+      "pronunciation": "[ɛ]",
+      "examples": {
+        "full": {
+          "word": "էկրան",
+          "transliteration": "ekran",
+          "meaning": "screen"
+        }
+      }
+    },
+    {
+      "char_upper": "Ը",
+      "char_lower": "ը",
+      "name": "Et",
+      "sound": "y/uh",
+      "category": "Vowel",
+      "pronunciation": "[ə]",
+      "examples": {
+        "full": {
+          "word": "ընկեր",
+          "transliteration": "ynker",
+          "meaning": "friend"
+        }
+      }
+    },
+    {
+      "char_upper": "Թ",
+      "char_lower": "թ",
+      "name": "To",
+      "sound": "t'",
+      "category": "Consonant",
+      "pronunciation": "[tʰ]",
+      "examples": {
+        "full": {
+          "word": "թագ",
+          "transliteration": "tag",
+          "meaning": "crown"
+        }
+      }
+    },
+    {
+      "char_upper": "Ժ",
+      "char_lower": "ժ",
+      "name": "Zhe",
+      "sound": "zh",
+      "category": "Consonant",
+      "pronunciation": "[ʒ]",
+      "examples": {
+        "full": {
+          "word": "ժամացույց",
+          "transliteration": "zhamatsuyts",
+          "meaning": "clock"
+        }
+      }
+    },
+    {
+      "char_upper": "Ի",
+      "char_lower": "ի",
+      "name": "Ini",
+      "sound": "i",
+      "category": "Vowel",
+      "pronunciation": "[i]",
+      "examples": {
+        "full": {
+          "word": "իմաստ",
+          "transliteration": "imast",
+          "meaning": "meaning"
+        }
+      }
+    },
+    {
+      "char_upper": "Լ",
+      "char_lower": "լ",
+      "name": "Liwn",
+      "sound": "l",
+      "category": "Consonant",
+      "pronunciation": "[l]",
+      "examples": {
+        "full": {
+          "word": "լավաշ",
+          "transliteration": "lavash",
+          "meaning": "flatbread"
+        }
+      }
+    },
+    {
+      "char_upper": "Խ",
+      "char_lower": "խ",
+      "name": "Khe",
+      "sound": "kh",
+      "category": "Consonant",
+      "pronunciation": "[x]",
+      "examples": {
+        "full": {
+          "word": "խաղող",
+          "transliteration": "khaghogh",
+          "meaning": "grapes"
+        }
+      }
+    },
+    {
+      "char_upper": "Ծ",
+      "char_lower": "ծ",
+      "name": "Tsa",
+      "sound": "ts",
+      "category": "Consonant",
+      "pronunciation": "[ts]",
+      "examples": {
+        "full": {
+          "word": "ծառ",
+          "transliteration": "tsar",
+          "meaning": "tree"
+        }
+      }
+    },
+    {
+      "char_upper": "Կ",
+      "char_lower": "կ",
+      "name": "Ken",
+      "sound": "k",
+      "category": "Consonant",
+      "pronunciation": "[k]",
+      "examples": {
+        "full": {
+          "word": "կատու",
+          "transliteration": "katu",
+          "meaning": "cat"
+        }
+      }
+    },
+    {
+      "char_upper": "Հ",
+      "char_lower": "հ",
+      "name": "Ho",
+      "sound": "h",
+      "category": "Consonant",
+      "pronunciation": "[h]",
+      "examples": {
+        "full": {
+          "word": "հայր",
+          "transliteration": "hayr",
+          "meaning": "father"
+        }
+      }
+    },
+    {
+      "char_upper": "Ձ",
+      "char_lower": "ձ",
+      "name": "Dza",
+      "sound": "dz",
+      "category": "Consonant",
+      "pronunciation": "[dz]",
+      "examples": {
+        "full": {
+          "word": "ձուկ",
+          "transliteration": "dzuk",
+          "meaning": "fish"
+        }
+      }
+    },
+    {
+      "char_upper": "Ղ",
+      "char_lower": "ղ",
+      "name": "Ghat",
+      "sound": "gh",
+      "category": "Consonant",
+      "pronunciation": "[ɣ]",
+      "examples": {
+        "full": {
+          "word": "ղեկ",
+          "transliteration": "ghek",
+          "meaning": "steering wheel"
+        }
+      }
+    },
+    {
+      "char_upper": "Ճ",
+      "char_lower": "ճ",
+      "name": "Tche",
+      "sound": "ch",
+      "category": "Consonant",
+      "pronunciation": "[tʃ]",
+      "examples": {
+        "full": {
+          "word": "ճանապարհ",
+          "transliteration": "tchanaparh",
+          "meaning": "road"
+        }
+      }
+    },
+    {
+      "char_upper": "Մ",
+      "char_lower": "մ",
+      "name": "Men",
+      "sound": "m",
+      "category": "Consonant",
+      "pronunciation": "[m]",
+      "examples": {
+        "full": {
+          "word": "մայր",
+          "transliteration": "mayr",
+          "meaning": "mother"
+        }
+      }
+    },
+    {
+      "char_upper": "Յ",
+      "char_lower": "յ",
+      "name": "Yi",
+      "sound": "y",
+      "category": "Consonant",
+      "pronunciation": "[j]",
+      "examples": {
+        "full": {
+          "word": "յուղ",
+          "transliteration": "yugh",
+          "meaning": "oil"
+        }
+      }
+    },
+    {
+      "char_upper": "Ն",
+      "char_lower": "ն",
+      "name": "Nu",
+      "sound": "n",
+      "category": "Consonant",
+      "pronunciation": "[n]",
+      "examples": {
+        "full": {
+          "word": "նամակ",
+          "transliteration": "namak",
+          "meaning": "letter"
+        }
+      }
+    },
+    {
+      "char_upper": "Շ",
+      "char_lower": "շ",
+      "name": "Sha",
+      "sound": "sh",
+      "category": "Consonant",
+      "pronunciation": "[ʃ]",
+      "examples": {
+        "full": {
+          "word": "շուն",
+          "transliteration": "shun",
+          "meaning": "dog"
+        }
+      }
+    },
+    {
+      "char_upper": "Ո",
+      "char_lower": "ո",
+      "name": "Vo",
+      "sound": "o/vo",
+      "category": "Vowel",
+      "pronunciation": "[o/vɔ]",
+      "examples": {
+        "full": {
+          "word": "որդի",
+          "transliteration": "vordi",
+          "meaning": "son"
+        }
+      }
+    },
+    {
+      "char_upper": "Չ",
+      "char_lower": "չ",
+      "name": "Cha",
+      "sound": "ch'",
+      "category": "Consonant",
+      "pronunciation": "[tʃʰ]",
+      "examples": {
+        "full": {
+          "word": "չորս",
+          "transliteration": "chors",
+          "meaning": "four"
+        }
+      }
+    },
+    {
+      "char_upper": "Պ",
+      "char_lower": "պ",
+      "name": "Pe",
+      "sound": "p",
+      "category": "Consonant",
+      "pronunciation": "[p]",
+      "examples": {
+        "full": {
+          "word": "պայուսակ",
+          "transliteration": "payusak",
+          "meaning": "bag"
+        }
+      }
+    },
+    {
+      "char_upper": "Ջ",
+      "char_lower": "ջ",
+      "name": "Jhe",
+      "sound": "j",
+      "category": "Consonant",
+      "pronunciation": "[dʒ]",
+      "examples": {
+        "full": {
+          "word": "ջուր",
+          "transliteration": "jur",
+          "meaning": "water"
+        }
+      }
+    },
+    {
+      "char_upper": "Ռ",
+      "char_lower": "ռ",
+      "name": "Ra",
+      "sound": "r",
+      "category": "Consonant",
+      "pronunciation": "[r]",
+      "examples": {
+        "full": {
+          "word": "ռումբ",
+          "transliteration": "rumb",
+          "meaning": "bomb"
+        }
+      }
+    },
+    {
+      "char_upper": "Ս",
+      "char_lower": "ս",
+      "name": "Se",
+      "sound": "s",
+      "category": "Consonant",
+      "pronunciation": "[s]",
+      "examples": {
+        "full": {
+          "word": "սեր",
+          "transliteration": "ser",
+          "meaning": "love"
+        }
+      }
+    },
+    {
+      "char_upper": "Վ",
+      "char_lower": "վ",
+      "name": "Vew",
+      "sound": "v",
+      "category": "Consonant",
+      "pronunciation": "[v]",
+      "examples": {
+        "full": {
+          "word": "վարդ",
+          "transliteration": "vard",
+          "meaning": "rose"
+        }
+      }
+    },
+    {
+      "char_upper": "Տ",
+      "char_lower": "տ",
+      "name": "Tiwn",
+      "sound": "t",
+      "category": "Consonant",
+      "pronunciation": "[t]",
+      "examples": {
+        "full": {
+          "word": "տուն",
+          "transliteration": "tun",
+          "meaning": "house"
+        }
+      }
+    },
+    {
+      "char_upper": "Ր",
+      "char_lower": "ր",
+      "name": "Re",
+      "sound": "r",
+      "category": "Consonant",
+      "pronunciation": "[ɾ]",
+      "examples": {
+        "full": {
+          "word": "րոպե",
+          "transliteration": "rope",
+          "meaning": "minute"
+        }
+      }
+    },
+    {
+      "char_upper": "Ց",
+      "char_lower": "ց",
+      "name": "Tso",
+      "sound": "ts'",
+      "category": "Consonant",
+      "pronunciation": "[tsʰ]",
+      "examples": {
+        "full": {
+          "word": "ցորեն",
+          "transliteration": "tsoren",
+          "meaning": "wheat"
+        }
+      }
+    },
+    {
+      "char_upper": "Ւ",
+      "char_lower": "ւ",
+      "name": "Wiwn",
+      "sound": "v/w",
+      "category": "Consonant",
+      "pronunciation": "[v]",
+      "examples": {
+        "full": {
+          "word": "ավազ",
+          "transliteration": "avaz",
+          "meaning": "sand"
+        }
+      }
+    },
+    {
+      "char_upper": "Փ",
+      "char_lower": "փ",
+      "name": "Piwr",
+      "sound": "p'",
+      "category": "Consonant",
+      "pronunciation": "[pʰ]",
+      "examples": {
+        "full": {
+          "word": "փող",
+          "transliteration": "pogh",
+          "meaning": "money"
+        }
+      }
+    },
+    {
+      "char_upper": "Ք",
+      "char_lower": "ք",
+      "name": "K'e",
+      "sound": "k'",
+      "category": "Consonant",
+      "pronunciation": "[kʰ]",
+      "examples": {
+        "full": {
+          "word": "քաղաք",
+          "transliteration": "kaghak",
+          "meaning": "city"
+        }
+      }
+    },
+    {
+      "char_upper": "Օ",
+      "char_lower": "օ",
+      "name": "O",
+      "sound": "o",
+      "category": "Vowel",
+      "pronunciation": "[o]",
+      "examples": {
+        "full": {
+          "word": "օդ",
+          "transliteration": "od",
+          "meaning": "air"
+        }
+      }
+    },
+    {
+      "char_upper": "Ֆ",
+      "char_lower": "ֆ",
+      "name": "Fe",
+      "sound": "f",
+      "category": "Consonant",
+      "pronunciation": "[f]",
+      "examples": {
+        "full": {
+          "word": "ֆուտբոլ",
+          "transliteration": "futbol",
+          "meaning": "football"
+        }
+      }
+    },
+    {
+      "char_upper": "և",
+      "char_lower": "և",
+      "name": "Yev",
+      "sound": "yev/ev",
+      "category": "Vowel",
+      "pronunciation": "[jev/ev]",
+      "examples": {
+        "full": {
+          "word": "ևս",
+          "transliteration": "yevs",
+          "meaning": "also"
+        }
+      }
+    }
+  ],
+  "vocabulary": [
+    {
+      "word": "Բարև",
+      "sound": "Barev",
+      "meaning": "hello"
+    },
+    {
+      "word": "Բարի լույս",
+      "sound": "Bari luys",
+      "meaning": "good morning"
+    },
+    {
+      "word": "Բարի երեկո",
+      "sound": "Bari yereko",
+      "meaning": "good evening"
+    },
+    {
+      "word": "Բարի գիշեր",
+      "sound": "Bari gisher",
+      "meaning": "good night"
+    },
+    {
+      "word": "Շնորհակալություն",
+      "sound": "Shnorhakalutyun",
+      "meaning": "thank you"
+    },
+    {
+      "word": "Խնդրեմ",
+      "sound": "Khndrem",
+      "meaning": "please / you're welcome"
+    },
+    {
+      "word": "Այո",
+      "sound": "Ayo",
+      "meaning": "yes"
+    },
+    {
+      "word": "Ոչ",
+      "sound": "Voch",
+      "meaning": "no"
+    },
+    {
+      "word": "Ինչպես ես",
+      "sound": "Inchpes es",
+      "meaning": "how are you?"
+    },
+    {
+      "word": "Լավ եմ",
+      "sound": "Lav em",
+      "meaning": "I am fine"
+    },
+    {
+      "word": "Ցտեսություն",
+      "sound": "Tstesutyun",
+      "meaning": "goodbye"
+    },
+    {
+      "word": "Հաջողություն",
+      "sound": "Hajoghutyun",
+      "meaning": "good luck"
+    },
+    {
+      "word": "Մեկ",
+      "sound": "Mek",
+      "meaning": "one"
+    },
+    {
+      "word": "Երկու",
+      "sound": "Yerku",
+      "meaning": "two"
+    },
+    {
+      "word": "Երեք",
+      "sound": "Yerek",
+      "meaning": "three"
+    },
+    {
+      "word": "Չորս",
+      "sound": "Chors",
+      "meaning": "four"
+    },
+    {
+      "word": "Հինգ",
+      "sound": "Hing",
+      "meaning": "five"
+    },
+    {
+      "word": "Տասը",
+      "sound": "Tase",
+      "meaning": "ten"
+    },
+    {
+      "word": "Մայր",
+      "sound": "Mayr",
+      "meaning": "mother"
+    },
+    {
+      "word": "Հայր",
+      "sound": "Hayr",
+      "meaning": "father"
+    },
+    {
+      "word": "Եղբայր",
+      "sound": "Yeghbayr",
+      "meaning": "brother"
+    },
+    {
+      "word": "Քույր",
+      "sound": "Kuyr",
+      "meaning": "sister"
+    },
+    {
+      "word": "Ընտանիք",
+      "sound": "Yntanik",
+      "meaning": "family"
+    },
+    {
+      "word": "Ընկեր",
+      "sound": "Ynker",
+      "meaning": "friend"
+    },
+    {
+      "word": "Տուն",
+      "sound": "Tun",
+      "meaning": "house"
+    },
+    {
+      "word": "Ջուր",
+      "sound": "Jur",
+      "meaning": "water"
+    },
+    {
+      "word": "Հաց",
+      "sound": "Hats",
+      "meaning": "bread"
+    },
+    {
+      "word": "Սեղան",
+      "sound": "Seghan",
+      "meaning": "table"
+    },
+    {
+      "word": "Աթոռ",
+      "sound": "Ator",
+      "meaning": "chair"
+    },
+    {
+      "word": "Գիրք",
+      "sound": "Girk",
+      "meaning": "book"
+    },
+    {
+      "word": "Մատիտ",
+      "sound": "Matit",
+      "meaning": "pencil"
+    },
+    {
+      "word": "Դուռ",
+      "sound": "Dur",
+      "meaning": "door"
+    },
+    {
+      "word": "Շուն",
+      "sound": "Shun",
+      "meaning": "dog"
+    },
+    {
+      "word": "Կատու",
+      "sound": "Katu",
+      "meaning": "cat"
+    },
+    {
+      "word": "Արև",
+      "sound": "Arev",
+      "meaning": "sun"
+    },
+    {
+      "word": "Լուսին",
+      "sound": "Lusin",
+      "meaning": "moon"
+    },
+    {
+      "word": "Քաղաք",
+      "sound": "Kaghak",
+      "meaning": "city"
+    },
+    {
+      "word": "Երկիր",
+      "sound": "Yerkir",
+      "meaning": "country"
+    },
+    {
+      "word": "Կարմիր",
+      "sound": "Karmir",
+      "meaning": "red"
+    },
+    {
+      "word": "Կապույտ",
+      "sound": "Kapuyt",
+      "meaning": "blue"
+    },
+    {
+      "word": "Դեղին",
+      "sound": "Deghin",
+      "meaning": "yellow"
+    },
+    {
+      "word": "Կանաչ",
+      "sound": "Kanach",
+      "meaning": "green"
+    },
+    {
+      "word": "Սպիտակ",
+      "sound": "Spitak",
+      "meaning": "white"
+    },
+    {
+      "word": "Սև",
+      "sound": "Sev",
+      "meaning": "black"
+    },
+    {
+      "word": "Ուտել",
+      "sound": "Utel",
+      "meaning": "to eat"
+    },
+    {
+      "word": "Խմել",
+      "sound": "Khmel",
+      "meaning": "to drink"
+    },
+    {
+      "word": "Գնալ",
+      "sound": "Gnal",
+      "meaning": "to go"
+    },
+    {
+      "word": "Կարդալ",
+      "sound": "Kardal",
+      "meaning": "to read"
+    },
+    {
+      "word": "Գրել",
+      "sound": "Grel",
+      "meaning": "to write"
+    },
+    {
+      "word": "Սիրել",
+      "sound": "Sirel",
+      "meaning": "to love"
+    }
+  ],
+  "sentences": [
+    {
+      "id": 1,
+      "english": {
+        "present": "I eat bread",
+        "past": "I ate bread",
+        "future": "I will eat bread"
+      },
+      "armenian": {
+        "present": [
+          "ես",
+          "հաց",
+          "եմ",
+          "ուտում"
+        ],
+        "past": [
+          "ես",
+          "հաց",
+          "կերա"
+        ],
+        "future": [
+          "ես",
+          "հաց",
+          "կուտեմ"
+        ]
+      }
+    },
+    {
+      "id": 2,
+      "english": {
+        "present": "She drinks water",
+        "past": "She drank water",
+        "future": "She will drink water"
+      },
+      "armenian": {
+        "present": [
+          "նա",
+          "ջուր",
+          "է",
+          "խմում"
+        ],
+        "past": [
+          "նա",
+          "ջուր",
+          "խմեց"
+        ],
+        "future": [
+          "նա",
+          "ջուր",
+          "կխմի"
+        ]
+      }
+    },
+    {
+      "id": 3,
+      "english": {
+        "present": "I go to school",
+        "past": "I went to school",
+        "future": "I will go to school"
+      },
+      "armenian": {
+        "present": [
+          "ես",
+          "դպրոց",
+          "եմ",
+          "գնում"
+        ],
+        "past": [
+          "ես",
+          "դպրոց",
+          "գնացի"
+        ],
+        "future": [
+          "ես",
+          "դպրոց",
+          "կգնամ"
+        ]
+      }
+    },
+    {
+      "id": 4,
+      "english": {
+        "present": "We learn Armenian",
+        "past": "We learned Armenian",
+        "future": "We will learn Armenian"
+      },
+      "armenian": {
+        "present": [
+          "մենք",
+          "հայերեն",
+          "ենք",
+          "սովորում"
+        ],
+        "past": [
+          "մենք",
+          "հայերեն",
+          "սովորեցինք"
+        ],
+        "future": [
+          "մենք",
+          "հայերեն",
+          "կսովորենք"
+        ]
+      }
+    },
+    {
+      "id": 5,
+      "english": {
+        "present": "He reads a book",
+        "past": "He read a book",
+        "future": "He will read a book"
+      },
+      "armenian": {
+        "present": [
+          "նա",
+          "գիրք",
+          "է",
+          "կարդում"
+        ],
+        "past": [
+          "նա",
+          "գիրք",
+          "կարդաց"
+        ],
+        "future": [
+          "նա",
+          "գիրք",
+          "կկարդա"
+        ]
+      }
+    },
+    {
+      "id": 6,
+      "english": {
+        "present": "They write letters",
+        "past": "They wrote letters",
+        "future": "They will write letters"
+      },
+      "armenian": {
+        "present": [
+          "նրանք",
+          "նամակներ",
+          "են",
+          "գրում"
+        ],
+        "past": [
+          "նրանք",
+          "նամակներ",
+          "գրեցին"
+        ],
+        "future": [
+          "նրանք",
+          "նամակներ",
+          "կգրեն"
+        ]
+      }
+    },
+    {
+      "id": 7,
+      "english": {
+        "present": "We buy apples",
+        "past": "We bought apples",
+        "future": "We will buy apples"
+      },
+      "armenian": {
+        "present": [
+          "մենք",
+          "խնձոր",
+          "ենք",
+          "գնում"
+        ],
+        "past": [
+          "մենք",
+          "խնձոր",
+          "գնեցինք"
+        ],
+        "future": [
+          "մենք",
+          "խնձոր",
+          "կգնենք"
+        ]
+      }
+    },
+    {
+      "id": 8,
+      "english": {
+        "present": "You speak English",
+        "past": "You spoke English",
+        "future": "You will speak English"
+      },
+      "armenian": {
+        "present": [
+          "դու",
+          "անգլերեն",
+          "ես",
+          "խոսում"
+        ],
+        "past": [
+          "դու",
+          "անգլերեն",
+          "խոսեցիր"
+        ],
+        "future": [
+          "դու",
+          "անգլերեն",
+          "կխոսես"
+        ]
+      }
+    },
+    {
+      "id": 9,
+      "english": {
+        "present": "I see the sun",
+        "past": "I saw the sun",
+        "future": "I will see the sun"
+      },
+      "armenian": {
+        "present": [
+          "ես",
+          "արևն",
+          "եմ",
+          "տեսնում"
+        ],
+        "past": [
+          "ես",
+          "արևը",
+          "տեսա"
+        ],
+        "future": [
+          "ես",
+          "արևը",
+          "կտեսնեմ"
+        ]
+      }
+    },
+    {
+      "id": 10,
+      "english": {
+        "present": "They open the door",
+        "past": "They opened the door",
+        "future": "They will open the door"
+      },
+      "armenian": {
+        "present": [
+          "նրանք",
+          "դուռն",
+          "են",
+          "բացում"
+        ],
+        "past": [
+          "նրանք",
+          "դուռը",
+          "բացեցին"
+        ],
+        "future": [
+          "նրանք",
+          "դուռը",
+          "կբացեն"
+        ]
+      }
+    },
+    {
+      "id": 11,
+      "english": {
+        "present": "She makes coffee",
+        "past": "She made coffee",
+        "future": "She will make coffee"
+      },
+      "armenian": {
+        "present": [
+          "նա",
+          "սուրճ",
+          "է",
+          "պատրաստում"
+        ],
+        "past": [
+          "նա",
+          "սուրճ",
+          "պատրաստեց"
+        ],
+        "future": [
+          "նա",
+          "սուրճ",
+          "կպատրաստի"
+        ]
+      }
+    },
+    {
+      "id": 12,
+      "english": {
+        "present": "I love my family",
+        "past": "I loved my family",
+        "future": "I will love my family"
+      },
+      "armenian": {
+        "present": [
+          "ես",
+          "իմ",
+          "ընտանիքին",
+          "եմ",
+          "սիրում"
+        ],
+        "past": [
+          "ես",
+          "իմ",
+          "ընտանիքին",
+          "սիրեցի"
+        ],
+        "future": [
+          "ես",
+          "իմ",
+          "ընտանիքին",
+          "կսիրեմ"
+        ]
+      }
+    },
+    {
+      "id": 13,
+      "english": {
+        "present": "We have a dog",
+        "past": "We had a dog",
+        "future": "We will have a dog"
+      },
+      "armenian": {
+        "present": [
+          "մենք",
+          "շուն",
+          "ունենք"
+        ],
+        "past": [
+          "մենք",
+          "շուն",
+          "ունեինք"
+        ],
+        "future": [
+          "մենք",
+          "շուն",
+          "կունենանք"
+        ]
+      }
+    },
+    {
+      "id": 14,
+      "english": {
+        "present": "You see the moon",
+        "past": "You saw the moon",
+        "future": "You will see the moon"
+      },
+      "armenian": {
+        "present": [
+          "դու",
+          "լուսինն",
+          "ես",
+          "տեսնում"
+        ],
+        "past": [
+          "դու",
+          "լուսինը",
+          "տեսար"
+        ],
+        "future": [
+          "դու",
+          "լուսինը",
+          "կտեսնես"
+        ]
+      }
+    },
+    {
+      "id": 15,
+      "english": {
+        "present": "He works in the city",
+        "past": "He worked in the city",
+        "future": "He will work in the city"
+      },
+      "armenian": {
+        "present": [
+          "նա",
+          "քաղաքում",
+          "է",
+          "աշխատում"
+        ],
+        "past": [
+          "նա",
+          "քաղաքում",
+          "աշխատեց"
+        ],
+        "future": [
+          "նա",
+          "քաղաքում",
+          "կաշխատի"
+        ]
+      }
+    },
+    {
+      "id": 16,
+      "english": {
+        "present": "They play football",
+        "past": "They played football",
+        "future": "They will play football"
+      },
+      "armenian": {
+        "present": [
+          "նրանք",
+          "ֆուտբոլ",
+          "են",
+          "խաղում"
+        ],
+        "past": [
+          "նրանք",
+          "ֆուտբոլ",
+          "խաղացին"
+        ],
+        "future": [
+          "նրանք",
+          "ֆուտբոլ",
+          "կխաղան"
+        ]
+      }
+    },
+    {
+      "id": 17,
+      "english": {
+        "present": "I drink tea",
+        "past": "I drank tea",
+        "future": "I will drink tea"
+      },
+      "armenian": {
+        "present": [
+          "ես",
+          "թեյ",
+          "եմ",
+          "խմում"
+        ],
+        "past": [
+          "ես",
+          "թեյ",
+          "խմեցի"
+        ],
+        "future": [
+          "ես",
+          "թեյ",
+          "կխմեմ"
+        ]
+      }
+    },
+    {
+      "id": 18,
+      "english": {
+        "present": "We live in Yerevan",
+        "past": "We lived in Yerevan",
+        "future": "We will live in Yerevan"
+      },
+      "armenian": {
+        "present": [
+          "մենք",
+          "Երևանում",
+          "ենք",
+          "ապրում"
+        ],
+        "past": [
+          "մենք",
+          "Երևանում",
+          "ապրեցինք"
+        ],
+        "future": [
+          "մենք",
+          "Երևանում",
+          "կապրենք"
+        ]
+      }
+    },
+    {
+      "id": 19,
+      "english": {
+        "present": "She eats an apricot",
+        "past": "She ate an apricot",
+        "future": "She will eat an apricot"
+      },
+      "armenian": {
+        "present": [
+          "նա",
+          "ծիրան",
+          "է",
+          "ուտում"
+        ],
+        "past": [
+          "նա",
+          "ծիրան",
+          "կերավ"
+        ],
+        "future": [
+          "նա",
+          "ծիրան",
+          "կուտի"
+        ]
+      }
+    },
+    {
+      "id": 20,
+      "english": {
+        "present": "He sings a song",
+        "past": "He sang a song",
+        "future": "He will sing a song"
+      },
+      "armenian": {
+        "present": [
+          "նա",
+          "երգ",
+          "է",
+          "երգում"
+        ],
+        "past": [
+          "նա",
+          "երգ",
+          "երգեց"
+        ],
+        "future": [
+          "նա",
+          "երգ",
+          "կերգի"
+        ]
+      }
+    },
+    {
+      "id": 21,
+      "english": {
+        "present": "I buy a pencil",
+        "past": "I bought a pencil",
+        "future": "I will buy a pencil"
+      },
+      "armenian": {
+        "present": [
+          "ես",
+          "մատիտ",
+          "եմ",
+          "գնում"
+        ],
+        "past": [
+          "ես",
+          "մատիտ",
+          "գնեցի"
+        ],
+        "future": [
+          "ես",
+          "մատիտ",
+          "կգնեմ"
+        ]
+      }
+    },
+    {
+      "id": 22,
+      "english": {
+        "present": "We write a book",
+        "past": "We wrote a book",
+        "future": "We will write a book"
+      },
+      "armenian": {
+        "present": [
+          "մենք",
+          "գիրք",
+          "ենք",
+          "գրում"
+        ],
+        "past": [
+          "մենք",
+          "գիրք",
+          "գրեցինք"
+        ],
+        "future": [
+          "մենք",
+          "գիրք",
+          "կգրենք"
+        ]
+      }
+    },
+    {
+      "id": 23,
+      "english": {
+        "present": "They clean the house",
+        "past": "They cleaned the house",
+        "future": "They will clean the house"
+      },
+      "armenian": {
+        "present": [
+          "նրանք",
+          "տունն",
+          "են",
+          "մաքրում"
+        ],
+        "past": [
+          "նրանք",
+          "տունը",
+          "մաքրեցին"
+        ],
+        "future": [
+          "նրանք",
+          "տունը",
+          "կմաքրեն"
+        ]
+      }
+    },
+    {
+      "id": 24,
+      "english": {
+        "present": "You close the window",
+        "past": "You closed the window",
+        "future": "You will close the window"
+      },
+      "armenian": {
+        "present": [
+          "դու",
+          "պատուհանն",
+          "ես",
+          "փակում"
+        ],
+        "past": [
+          "դու",
+          "պատուհանը",
+          "փակեցիր"
+        ],
+        "future": [
+          "դու",
+          "պատուհանը",
+          "կփակես"
+        ]
+      }
+    },
+    {
+      "id": 25,
+      "english": {
+        "present": "I want water",
+        "past": "I wanted water",
+        "future": "I will want water"
+      },
+      "armenian": {
+        "present": [
+          "ես",
+          "ջուր",
+          "եմ",
+          "ուզում"
+        ],
+        "past": [
+          "ես",
+          "ջուր",
+          "ուզեցի"
+        ],
+        "future": [
+          "ես",
+          "ջուր",
+          "կուզեմ"
+        ]
+      }
+    },
+    {
+      "id": 26,
+      "english": {
+        "present": "She loves flowers",
+        "past": "She loved flowers",
+        "future": "She will love flowers"
+      },
+      "armenian": {
+        "present": [
+          "նա",
+          "ծաղիկներ",
+          "է",
+          "սիրում"
+        ],
+        "past": [
+          "նա",
+          "ծաղիկներ",
+          "սիրեց"
+        ],
+        "future": [
+          "նա",
+          "ծաղիկներ",
+          "կսիրի"
+        ]
+      }
+    },
+    {
+      "id": 27,
+      "english": {
+        "present": "We watch the movie",
+        "past": "We watched the movie",
+        "future": "We will watch the movie"
+      },
+      "armenian": {
+        "present": [
+          "մենք",
+          "ֆիլմն",
+          "ենք",
+          "դիտում"
+        ],
+        "past": [
+          "մենք",
+          "ֆիլմը",
+          "դիտեցինք"
+        ],
+        "future": [
+          "մենք",
+          "ֆիլմը",
+          "կդիտենք"
+        ]
+      }
+    },
+    {
+      "id": 28,
+      "english": {
+        "present": "He sells carpets",
+        "past": "He sold carpets",
+        "future": "He will sell carpets"
+      },
+      "armenian": {
+        "present": [
+          "նա",
+          "գորգեր",
+          "է",
+          "վաճառում"
+        ],
+        "past": [
+          "նա",
+          "գորգեր",
+          "վաճառեց"
+        ],
+        "future": [
+          "նա",
+          "գորգեր",
+          "կվաճառի"
+        ]
+      }
+    },
+    {
+      "id": 29,
+      "english": {
+        "present": "They ask a question",
+        "past": "They asked a question",
+        "future": "They will ask a question"
+      },
+      "armenian": {
+        "present": [
+          "նրանք",
+          "հարց",
+          "են",
+          "տալիս"
+        ],
+        "past": [
+          "նրանք",
+          "հարց",
+          "տվեցին"
+        ],
+        "future": [
+          "նրանք",
+          "հարց",
+          "կտան"
+        ]
+      }
+    },
+    {
+      "id": 30,
+      "english": {
+        "present": "I find the keys",
+        "past": "I found the keys",
+        "future": "I will find the keys"
+      },
+      "armenian": {
+        "present": [
+          "ես",
+          "բանալիներն",
+          "եմ",
+          "գտնում"
+        ],
+        "past": [
+          "ես",
+          "բանալիները",
+          "գտա"
+        ],
+        "future": [
+          "ես",
+          "բանալիները",
+          "կգտնեմ"
+        ]
+      }
+    },
+    {
+      "id": 31,
+      "english": {
+        "present": "We visit the church",
+        "past": "We visited the church",
+        "future": "We will visit the church"
+      },
+      "armenian": {
+        "present": [
+          "մենք",
+          "եկեղեցի",
+          "ենք",
+          "այցելում"
+        ],
+        "past": [
+          "մենք",
+          "եկեղեցի",
+          "այցելեցինք"
+        ],
+        "future": [
+          "մենք",
+          "եկեղեցի",
+          "կայցելենք"
+        ]
+      }
+    },
+    {
+      "id": 32,
+      "english": {
+        "present": "You bring the bread",
+        "past": "You brought the bread",
+        "future": "You will bring the bread"
+      },
+      "armenian": {
+        "present": [
+          "դու",
+          "հացն",
+          "ես",
+          "բերում"
+        ],
+        "past": [
+          "դու",
+          "հացը",
+          "բերեցիր"
+        ],
+        "future": [
+          "դու",
+          "հացը",
+          "կբերես"
+        ]
+      }
+    },
+    {
+      "id": 33,
+      "english": {
+        "present": "She speaks Armenian",
+        "past": "She spoke Armenian",
+        "future": "She will speak Armenian"
+      },
+      "armenian": {
+        "present": [
+          "նա",
+          "հայերեն",
+          "է",
+          "խոսում"
+        ],
+        "past": [
+          "նա",
+          "հայերեն",
+          "խոսեց"
+        ],
+        "future": [
+          "նա",
+          "հայերեն",
+          "կխոսի"
+        ]
+      }
+    },
+    {
+      "id": 34,
+      "english": {
+        "present": "He runs fast",
+        "past": "He ran fast",
+        "future": "He will run fast"
+      },
+      "armenian": {
+        "present": [
+          "նա",
+          "արագ",
+          "է",
+          "վազում"
+        ],
+        "past": [
+          "նա",
+          "արագ",
+          "վազեց"
+        ],
+        "future": [
+          "նա",
+          "արագ",
+          "կվազի"
+        ]
+      }
+    },
+    {
+      "id": 35,
+      "english": {
+        "present": "They build a wall",
+        "past": "They built a wall",
+        "future": "They will build a wall"
+      },
+      "armenian": {
+        "present": [
+          "նրանք",
+          "պատ",
+          "են",
+          "կառուցում"
+        ],
+        "past": [
+          "նրանք",
+          "պատ",
+          "կառուցեցին"
+        ],
+        "future": [
+          "նրանք",
+          "պատ",
+          "կկառուցեն"
+        ]
+      }
+    },
+    {
+      "id": 36,
+      "english": {
+        "present": "I know his name",
+        "past": "I knew his name",
+        "future": "I will know his name"
+      },
+      "armenian": {
+        "present": [
+          "ես",
+          "նրա",
+          "անունը",
+          "գիտեմ"
+        ],
+        "past": [
+          "ես",
+          "նրա",
+          "անունը",
+          "գիտեի"
+        ],
+        "future": [
+          "ես",
+          "նրա",
+          "անունը",
+          "կիմանամ"
+        ]
+      }
+    },
+    {
+      "id": 37,
+      "english": {
+        "present": "We eat dinner",
+        "past": "We ate dinner",
+        "future": "We will eat dinner"
+      },
+      "armenian": {
+        "present": [
+          "մենք",
+          "ընթրում",
+          "ենք"
+        ],
+        "past": [
+          "մենք",
+          "ընթրեցինք"
+        ],
+        "future": [
+          "մենք",
+          "կընթրենք"
+        ]
+      }
+    },
+    {
+      "id": 38,
+      "english": {
+        "present": "You hear the sound",
+        "past": "You heard the sound",
+        "future": "You will hear the sound"
+      },
+      "armenian": {
+        "present": [
+          "դու",
+          "ձայնն",
+          "ես",
+          "լսում"
+        ],
+        "past": [
+          "դու",
+          "ձայնը",
+          "լսեցիր"
+        ],
+        "future": [
+          "դու",
+          "ձայնը",
+          "կլսես"
+        ]
+      }
+    },
+    {
+      "id": 39,
+      "english": {
+        "present": "She likes apricots",
+        "past": "She liked apricots",
+        "future": "She will like apricots"
+      },
+      "armenian": {
+        "present": [
+          "նա",
+          "ծիրան",
+          "է",
+          "սիրում"
+        ],
+        "past": [
+          "նա",
+          "ծիրան",
+          "սիրեց"
+        ],
+        "future": [
+          "նա",
+          "ծաղիկներ",
+          "կսիրի"
+        ]
+      }
+    },
+    {
+      "id": 40,
+      "english": {
+        "present": "He calls his friend",
+        "past": "He called his friend",
+        "future": "He will call his friend"
+      },
+      "armenian": {
+        "present": [
+          "նա",
+          "իր",
+          "ընկերոջն",
+          "է",
+          "զանգում"
+        ],
+        "past": [
+          "նա",
+          "իր",
+          "ընկերոջը",
+          "զանգեց"
+        ],
+        "future": [
+          "նա",
+          "իր",
+          "ընկերոջը",
+          "կզանգի"
+        ]
+      }
+    },
+    {
+      "id": 41,
+      "english": {
+        "present": "They take the book",
+        "past": "They took the book",
+        "future": "They will take the book"
+      },
+      "armenian": {
+        "present": [
+          "նրանք",
+          "գիրքը",
+          "վերցնում",
+          "են"
+        ],
+        "past": [
+          "նրանք",
+          "գիրքը",
+          "վերցրեցին"
+        ],
+        "future": [
+          "նրանք",
+          "գիրքը",
+          "կվերցնեն"
+        ]
+      }
+    },
+    {
+      "id": 42,
+      "english": {
+        "present": "I help my brother",
+        "past": "I helped my brother",
+        "future": "I will help my brother"
+      },
+      "armenian": {
+        "present": [
+          "ես",
+          "իմ",
+          "եղբորն",
+          "եմ",
+          "օգնում"
+        ],
+        "past": [
+          "ես",
+          "իմ",
+          "եղբորը",
+          "օգնեցի"
+        ],
+        "future": [
+          "ես",
+          "իմ",
+          "եղբորը",
+          "կօգնեմ"
+        ]
+      }
+    },
+    {
+      "id": 43,
+      "english": {
+        "present": "We wait for you",
+        "past": "We waited for you",
+        "future": "We will wait for you"
+      },
+      "armenian": {
+        "present": [
+          "մենք",
+          "քեզ",
+          "ենք",
+          "սպասում"
+        ],
+        "past": [
+          "մենք",
+          "քեզ",
+          "սպասեցինք"
+        ],
+        "future": [
+          "մենք",
+          "քեզ",
+          "կսպասենք"
+        ]
+      }
+    },
+    {
+      "id": 44,
+      "english": {
+        "present": "You study history",
+        "past": "You studied history",
+        "future": "You will study history"
+      },
+      "armenian": {
+        "present": [
+          "դու",
+          "պատմություն",
+          "ես",
+          "սովորում"
+        ],
+        "past": [
+          "դու",
+          "պատմություն",
+          "սովորեցիր"
+        ],
+        "future": [
+          "դու",
+          "պատմություն",
+          "կսովորես"
+        ]
+      }
+    },
+    {
+      "id": 45,
+      "english": {
+        "present": "She cooks fish",
+        "past": "She cooked fish",
+        "future": "She will cook fish"
+      },
+      "armenian": {
+        "present": [
+          "նա",
+          "ձուկ",
+          "է",
+          "եփում"
+        ],
+        "past": [
+          "նա",
+          "ձուկ",
+          "եփեց"
+        ],
+        "future": [
+          "նա",
+          "ձուկ",
+          "կեփի"
+        ]
+      }
+    },
+    {
+      "id": 46,
+      "english": {
+        "present": "He counts the money",
+        "past": "He counted the money",
+        "future": "He will count the money"
+      },
+      "armenian": {
+        "present": [
+          "նա",
+          "փողն",
+          "է",
+          "հաշվում"
+        ],
+        "past": [
+          "նա",
+          "փողը",
+          "հաշվեց"
+        ],
+        "future": [
+          "նա",
+          "փողը",
+          "կհաշվի"
+        ]
+      }
+    },
+    {
+      "id": 47,
+      "english": {
+        "present": "They draw a picture",
+        "past": "They drew a picture",
+        "future": "They will draw a picture"
+      },
+      "armenian": {
+        "present": [
+          "նրանք",
+          "նկար",
+          "են",
+          "նկարում"
+        ],
+        "past": [
+          "նրանք",
+          "նկար",
+          "նկարեցին"
+        ],
+        "future": [
+          "նրանք",
+          "նկար",
+          "կնկարեն"
+        ]
+      }
+    },
+    {
+      "id": 48,
+      "english": {
+        "present": "I thank you",
+        "past": "I thanked you",
+        "future": "I will thank you"
+      },
+      "armenian": {
+        "present": [
+          "ես",
+          "քեզ",
+          "շնորհակալություն",
+          "եմ",
+          "հայտնում"
+        ],
+        "past": [
+          "ես",
+          "քեզ",
+          "շնորհակալություն",
+          "հայտնեցի"
+        ],
+        "future": [
+          "ես",
+          "քեզ",
+          "շնորհակալություն",
+          "կհայտնեմ"
+        ]
+      }
+    },
+    {
+      "id": 49,
+      "english": {
+        "present": "We finish the lesson",
+        "past": "We finished the lesson",
+        "future": "We will finish the lesson"
+      },
+      "armenian": {
+        "present": [
+          "մենք",
+          "դասն",
+          "ավարտում",
+          "ենք"
+        ],
+        "past": [
+          "մենք",
+          "դասը",
+          "ավարտեցինք"
+        ],
+        "future": [
+          "մենք",
+          "դասը",
+          "կավարտենք"
+        ]
+      }
+    },
+    {
+      "id": 50,
+      "english": {
+        "present": "They start the game",
+        "past": "They started the game",
+        "future": "They will start the game"
+      },
+      "armenian": {
+        "present": [
+          "նրանք",
+          "խաղն",
+          "սկսում",
+          "են"
+        ],
+        "past": [
+          "նրանք",
+          "խաղը",
+          "սկսեցին"
+        ],
+        "future": [
+          "նրանք",
+          "խաղը",
+          "կսկսեն"
+        ]
+      }
+    }
+  ],
+  "stories": {
+    "story1": {
+      "title": "Երևան — Վարդագույն Քաղաք (Yerevan - The Pink City)",
+      "content": [
+        {
+          "word": "Երևանը",
+          "sound": "Yerevane",
+          "meaning": "Yerevan"
+        },
+        {
+          "word": "հայտնի",
+          "sound": "haytni",
+          "meaning": "famous"
+        },
+        {
+          "word": "է",
+          "sound": "e",
+          "meaning": "is"
+        },
+        {
+          "word": "որպես",
+          "sound": "vorpes",
+          "meaning": "as"
+        },
+        {
+          "word": "վարդագույն",
+          "sound": "vardaguyn",
+          "meaning": "pink"
+        },
+        {
+          "word": "քաղաք",
+          "sound": "kaghak",
+          "meaning": "city"
+        },
+        {
+          "word": "։",
+          "sound": "։",
+          "meaning": "."
+        },
+        {
+          "word": "Այն",
+          "sound": "Ayn",
+          "meaning": "It"
+        },
+        {
+          "word": "Հայաստանի",
+          "sound": "Hayastani",
+          "meaning": "of Armenia"
+        },
+        {
+          "word": "մայրաքաղաքն",
+          "sound": "mayrakaghakn",
+          "meaning": "the capital"
+        },
+        {
+          "word": "է",
+          "sound": "e",
+          "meaning": "is"
+        },
+        {
+          "word": "։",
+          "sound": "։",
+          "meaning": "."
+        },
+        {
+          "word": "Շենքերը",
+          "sound": "Shenkere",
+          "meaning": "The buildings"
+        },
+        {
+          "word": "կառուցված",
+          "sound": "karutsvats",
+          "meaning": "built"
+        },
+        {
+          "word": "են",
+          "sound": "en",
+          "meaning": "are"
+        },
+        {
+          "word": "վարդագույն",
+          "sound": "vardaguyn",
+          "meaning": "pink"
+        },
+        {
+          "word": "տուֆից",
+          "sound": "tufits",
+          "meaning": "from tuff stone"
+        },
+        {
+          "word": "։",
+          "sound": "։",
+          "meaning": "."
+        },
+        {
+          "word": "Մարդիկ",
+          "sound": "Mardik",
+          "meaning": "People"
+        },
+        {
+          "word": "սիրում",
+          "sound": "sirum",
+          "meaning": "love"
+        },
+        {
+          "word": "են",
+          "sound": "en",
+          "meaning": "do"
+        },
+        {
+          "word": "զբոսնել",
+          "sound": "zbosnel",
+          "meaning": "to stroll"
+        },
+        {
+          "word": "հրապարակում",
+          "sound": "hraparakum",
+          "meaning": "in the square"
+        },
+        {
+          "word": "։",
+          "sound": "։",
+          "meaning": "."
+        }
+      ]
+    },
+    "story2": {
+      "title": "Սևանա Լիճ — Կապույտ Աչք (Lake Sevan - The Blue Eye)",
+      "content": [
+        {
+          "word": "Սևանա",
+          "sound": "Sevana",
+          "meaning": "of Sevan"
+        },
+        {
+          "word": "լիճը",
+          "sound": "litche",
+          "meaning": "the lake"
+        },
+        {
+          "word": "Հայաստանի",
+          "sound": "Hayastani",
+          "meaning": "of Armenia"
+        },
+        {
+          "word": "կապույտ",
+          "sound": "kapuyt",
+          "meaning": "blue"
+        },
+        {
+          "word": "մարգարիտն",
+          "sound": "margaritn",
+          "meaning": "the pearl"
+        },
+        {
+          "word": "է",
+          "sound": "e",
+          "meaning": "is"
+        },
+        {
+          "word": "։",
+          "sound": "։",
+          "meaning": "."
+        },
+        {
+          "word": "Այն",
+          "sound": "Ayn",
+          "meaning": "It"
+        },
+        {
+          "word": "բարձրլեռնային",
+          "sound": "bardzrlergayin",
+          "meaning": "high-mountainous"
+        },
+        {
+          "word": "մեծ",
+          "sound": "mets",
+          "meaning": "large"
+        },
+        {
+          "word": "լիճ",
+          "sound": "litch",
+          "meaning": "lake"
+        },
+        {
+          "word": "է",
+          "sound": "e",
+          "meaning": "is"
+        },
+        {
+          "word": "։",
+          "sound": "։",
+          "meaning": "."
+        },
+        {
+          "word": "Այնտեղ",
+          "sound": "Antegh",
+          "meaning": "There"
+        },
+        {
+          "word": "կա",
+          "sound": "ka",
+          "meaning": "exists"
+        },
+        {
+          "word": "հին",
+          "sound": "hin",
+          "meaning": "old"
+        },
+        {
+          "word": "վանք",
+          "sound": "vank",
+          "meaning": "monastery"
+        },
+        {
+          "word": "։",
+          "sound": "։",
+          "meaning": "."
+        },
+        {
+          "word": "Մարդիկ",
+          "sound": "Mardik",
+          "meaning": "People"
+        },
+        {
+          "word": "ամռանը",
+          "sound": "amrane",
+          "meaning": "in the summer"
+        },
+        {
+          "word": "լողում",
+          "sound": "loghum",
+          "meaning": "swim"
+        },
+        {
+          "word": "են",
+          "sound": "en",
+          "meaning": "do"
+        },
+        {
+          "word": "լճում",
+          "sound": "ltchum",
+          "meaning": "in the lake"
+        },
+        {
+          "word": "։",
+          "sound": "։",
+          "meaning": "."
+        }
+      ]
+    },
+    "story3": {
+      "title": "Արարատ Լեռ — Սրբազան Գագաթ (Mount Ararat - Sacred Peak)",
+      "content": [
+        {
+          "word": "Արարատը",
+          "sound": "Ararate",
+          "meaning": "Ararat"
+        },
+        {
+          "word": "սուրբ",
+          "sound": "surb",
+          "meaning": "sacred"
+        },
+        {
+          "word": "լեռ",
+          "sound": "ler",
+          "meaning": "mountain"
+        },
+        {
+          "word": "է",
+          "sound": "e",
+          "meaning": "is"
+        },
+        {
+          "word": "հայերի",
+          "sound": "hayeri",
+          "meaning": "for Armenians"
+        },
+        {
+          "word": "համար",
+          "sound": "hamar",
+          "meaning": "for"
+        },
+        {
+          "word": "։",
+          "sound": "։",
+          "meaning": "."
+        },
+        {
+          "word": "Այն",
+          "sound": "Ayn",
+          "meaning": "It"
+        },
+        {
+          "word": "ունի",
+          "sound": "uni",
+          "meaning": "has"
+        },
+        {
+          "word": "երկու",
+          "sound": "yerku",
+          "meaning": "two"
+        },
+        {
+          "word": "գագաթ",
+          "sound": "gagat",
+          "meaning": "summit"
+        },
+        {
+          "word": "Մասիս",
+          "sound": "Masis",
+          "meaning": "Masis"
+        },
+        {
+          "word": "և",
+          "sound": "yev",
+          "meaning": "and"
+        },
+        {
+          "word": "Սիս",
+          "sound": "Sis",
+          "meaning": "Sis"
+        },
+        {
+          "word": "։",
+          "sound": "։",
+          "meaning": "."
+        },
+        {
+          "word": "Լեռը",
+          "sound": "Lere",
+          "meaning": "The mountain"
+        },
+        {
+          "word": "երևում",
+          "sound": "yerevum",
+          "meaning": "is visible"
+        },
+        {
+          "word": "է",
+          "sound": "e",
+          "meaning": "is"
+        },
+        {
+          "word": "Երևանից",
+          "sound": "Yerevanits",
+          "meaning": "from Yerevan"
+        },
+        {
+          "word": "ամեն",
+          "sound": "amen",
+          "meaning": "every"
+        },
+        {
+          "word": "օր",
+          "sound": "or",
+          "meaning": "day"
+        },
+        {
+          "word": "։",
+          "sound": "։",
+          "meaning": "."
+        },
+        {
+          "word": "Այն",
+          "sound": "Ayn",
+          "meaning": "It"
+        },
+        {
+          "word": "հայոց",
+          "sound": "hayots",
+          "meaning": "Armenian"
+        },
+        {
+          "word": "խորհրդանիշն",
+          "sound": "khorhrdanishn",
+          "meaning": "the symbol"
+        },
+        {
+          "word": "է",
+          "sound": "e",
+          "meaning": "is"
+        },
+        {
+          "word": "։",
+          "sound": "։",
+          "meaning": "."
+        }
+      ]
+    },
+    "story4": {
+      "title": "Տաթևի Վանք — Թևեր Տաթևին (Tatev Monastery - Wings of Tatev)",
+      "content": [
+        {
+          "word": "Տաթևի",
+          "sound": "Tatevi",
+          "meaning": "of Tatev"
+        },
+        {
+          "word": "վանքը",
+          "sound": "vanke",
+          "meaning": "the monastery"
+        },
+        {
+          "word": "կառուցվել",
+          "sound": "karutsvel",
+          "meaning": "was built"
+        },
+        {
+          "word": "է",
+          "sound": "e",
+          "meaning": "is"
+        },
+        {
+          "word": "իններորդ",
+          "sound": "innerord",
+          "meaning": "9th"
+        },
+        {
+          "word": "դարում",
+          "sound": "darum",
+          "meaning": "century"
+        },
+        {
+          "word": "։",
+          "sound": "։",
+          "meaning": "."
+        },
+        {
+          "word": "Այն",
+          "sound": "Ayn",
+          "meaning": "It"
+        },
+        {
+          "word": "գտնվում",
+          "sound": "gtnvum",
+          "meaning": "is located"
+        },
+        {
+          "word": "է",
+          "sound": "e",
+          "meaning": "is"
+        },
+        {
+          "word": "բարձր",
+          "sound": "bardzr",
+          "meaning": "high"
+        },
+        {
+          "word": "ժայռի",
+          "sound": "zhayri",
+          "meaning": "cliff"
+        },
+        {
+          "word": "վրա",
+          "sound": "vra",
+          "meaning": "on"
+        },
+        {
+          "word": "։",
+          "sound": "։",
+          "meaning": "."
+        },
+        {
+          "word": "Աշխարհի",
+          "sound": "Ashkharhi",
+          "meaning": "World's"
+        },
+        {
+          "word": "ամենաերկար",
+          "sound": "amenayerkar",
+          "meaning": "longest"
+        },
+        {
+          "word": "ճոպանուղին",
+          "sound": "tchopanughin",
+          "meaning": "cableway"
+        },
+        {
+          "word": "տանում",
+          "sound": "tanum",
+          "meaning": "leads"
+        },
+        {
+          "word": "է",
+          "sound": "e",
+          "meaning": "is"
+        },
+        {
+          "word": "վանք",
+          "sound": "vank",
+          "meaning": "to the monastery"
+        },
+        {
+          "word": "։",
+          "sound": "։",
+          "meaning": "."
+        },
+        {
+          "word": "Ճոպանուղին",
+          "sound": "Tchopanughin",
+          "meaning": "The cableway"
+        },
+        {
+          "word": "կոչվում",
+          "sound": "kotchvum",
+          "meaning": "is called"
+        },
+        {
+          "word": "է",
+          "sound": "e",
+          "meaning": "is"
+        },
+        {
+          "word": "Թևեր",
+          "sound": "Tever",
+          "meaning": "Wings"
+        },
+        {
+          "word": "Տաթևի",
+          "sound": "Tatevi",
+          "meaning": "of Tatev"
+        },
+        {
+          "word": "։",
+          "sound": "։",
+          "meaning": "."
+        }
+      ]
+    },
+    "story5": {
+      "title": "Հայկական Ծիրան — Ծիրանի Ծառ (Armenian Apricots - Tsiran)",
+      "content": [
+        {
+          "word": "Ծիրանը",
+          "sound": "Tsirane",
+          "meaning": "The apricot"
+        },
+        {
+          "word": "հայկական",
+          "sound": "haykական",
+          "meaning": "Armenian"
+        },
+        {
+          "word": "ազգային",
+          "sound": "azgayin",
+          "meaning": "national"
+        },
+        {
+          "word": "միրգն",
+          "sound": "mirgn",
+          "meaning": "the fruit"
+        },
+        {
+          "word": "է",
+          "sound": "e",
+          "meaning": "is"
+        },
+        {
+          "word": "։",
+          "sound": "։",
+          "meaning": "."
+        },
+        {
+          "word": "Լատիներեն",
+          "sound": "Latineren",
+          "meaning": "In Latin"
+        },
+        {
+          "word": "անունն",
+          "sound": "anunn",
+          "meaning": "the name"
+        },
+        {
+          "word": "է",
+          "sound": "e",
+          "meaning": "is"
+        },
+        {
+          "word": "Prunus",
+          "sound": "Prunus",
+          "meaning": "Prunus"
+        },
+        {
+          "word": "armeniaca",
+          "sound": "armeniaca",
+          "meaning": "armeniaca"
+        },
+        {
+          "word": "։",
+          "sound": "։",
+          "meaning": "."
+        },
+        {
+          "word": "Այն",
+          "sound": "Ayn",
+          "meaning": "It"
+        },
+        {
+          "word": "ունի",
+          "sound": "uni",
+          "meaning": "has"
+        },
+        {
+          "word": "ոսկեգույն",
+          "sound": "voskeguyn",
+          "meaning": "golden"
+        },
+        {
+          "word": "գույն",
+          "sound": "guyn",
+          "meaning": "color"
+        },
+        {
+          "word": "և",
+          "sound": "yev",
+          "meaning": "and"
+        },
+        {
+          "word": "ጣፋጭ",
+          "sound": "tafach",
+          "meaning": "sweet"
+        },
+        {
+          "word": "քաղցր",
+          "sound": "kaghthsr",
+          "meaning": "sweet"
+        },
+        {
+          "word": "համ",
+          "sound": "ham",
+          "meaning": "taste"
+        },
+        {
+          "word": "։",
+          "sound": "։",
+          "meaning": "."
+        },
+        {
+          "word": "Հայերը",
+          "sound": "Hayere",
+          "meaning": "Armenians"
+        },
+        {
+          "word": "ծիրանից",
+          "sound": "tsiranits",
+          "meaning": "from apricot"
+        },
+        {
+          "word": "պատրաստում",
+          "sound": "patrastum",
+          "meaning": "make"
+        },
+        {
+          "word": "են",
+          "sound": "en",
+          "meaning": "do"
+        },
+        {
+          "word": "լավ",
+          "sound": "lav",
+          "meaning": "good"
+        },
+        {
+          "word": "չիր",
+          "sound": "tchir",
+          "meaning": "dried fruit"
+        },
+        {
+          "word": "։",
+          "sound": "։",
+          "meaning": "."
+        }
+      ]
+    },
+    "story6": {
+      "title": "Շախմատը Հայաստանում (Chess in Armenia)",
+      "content": [
+        {
+          "word": "Շախմատը",
+          "sound": "Shakhmate",
+          "meaning": "Chess"
+        },
+        {
+          "word": "շատ",
+          "sound": "shat",
+          "meaning": "very"
+        },
+        {
+          "word": "սիրված",
+          "sound": "sirvats",
+          "meaning": "loved"
+        },
+        {
+          "word": "խաղ",
+          "sound": "khagh",
+          "meaning": "game"
+        },
+        {
+          "word": "է",
+          "sound": "e",
+          "meaning": "is"
+        },
+        {
+          "word": "Հայաստանում",
+          "sound": "Hayastanum",
+          "meaning": "in Armenia"
+        },
+        {
+          "word": "։",
+          "sound": "։",
+          "meaning": "."
+        },
+        {
+          "word": "Այն",
+          "sound": "Ayn",
+          "meaning": "It"
+        },
+        {
+          "word": "դպրոցական",
+          "sound": "dprotsakan",
+          "meaning": "school"
+        },
+        {
+          "word": "պարտադիր",
+          "sound": "partadir",
+          "meaning": "mandatory"
+        },
+        {
+          "word": "առարկա",
+          "sound": "ararka",
+          "meaning": "subject"
+        },
+        {
+          "word": "է",
+          "sound": "e",
+          "meaning": "is"
+        },
+        {
+          "word": "։",
+          "sound": "։",
+          "meaning": "."
+        },
+        {
+          "word": "Մեր",
+          "sound": "Mer",
+          "meaning": "Our"
+        },
+        {
+          "word": "երկիրը",
+          "sound": "yerkire",
+          "meaning": "country"
+        },
+        {
+          "word": "ունի",
+          "sound": "uni",
+          "meaning": "has"
+        },
+        {
+          "word": "բազում",
+          "sound": "bazum",
+          "meaning": "many"
+        },
+        {
+          "word": "աշխարհի",
+          "sound": "ashkharhi",
+          "meaning": "world"
+        },
+        {
+          "word": "չեմպիոններ",
+          "sound": "chempionner",
+          "meaning": "champions"
+        },
+        {
+          "word": "։",
+          "sound": "։",
+          "meaning": "."
+        },
+        {
+          "word": "Շախմատը",
+          "sound": "Shakhmate",
+          "meaning": "Chess"
+        },
+        {
+          "word": "զարգացնում",
+          "sound": "zargatsnum",
+          "meaning": "develops"
+        },
+        {
+          "word": "է",
+          "sound": "e",
+          "meaning": "is"
+        },
+        {
+          "word": "մտածողությունը",
+          "sound": "mtatsoghutyune",
+          "meaning": "the thinking"
+        },
+        {
+          "word": "։",
+          "sound": "։",
+          "meaning": "."
+        }
+      ]
+    },
+    "story7": {
+      "title": "Հայոց Տառերի Հուշարձան (Armenian Alphabet Monument)",
+      "content": [
+        {
+          "word": "Այս",
+          "sound": "Ays",
+          "meaning": "This"
+        },
+        {
+          "word": "հուշարձանը",
+          "sound": "hushardzane",
+          "meaning": "monument"
+        },
+        {
+          "word": "գտնվում",
+          "sound": "gtnvum",
+          "meaning": "is located"
+        },
+        {
+          "word": "է",
+          "sound": "e",
+          "meaning": "is"
+        },
+        {
+          "word": "Արագածի",
+          "sound": "Aragatsi",
+          "meaning": "of Aragats"
+        },
+        {
+          "word": "լանջին",
+          "sound": "lanjin",
+          "meaning": "on the slope"
+        },
+        {
+          "word": "։",
+          "sound": "։",
+          "meaning": "."
+        },
+        {
+          "word": "Այնտեղ",
+          "sound": "Ayntegh",
+          "meaning": "There"
+        },
+        {
+          "word": "կան",
+          "sound": "kan",
+          "meaning": "exist"
+        },
+        {
+          "word": "երեսունինը",
+          "sound": "yeresunine",
+          "meaning": "39"
+        },
+        {
+          "word": "քարե",
+          "sound": "kare",
+          "meaning": "stone"
+        },
+        {
+          "word": "տառեր",
+          "sound": "tarer",
+          "meaning": "letters"
+        },
+        {
+          "word": "։",
+          "sound": "։",
+          "meaning": "."
+        },
+        {
+          "word": "Տառերը",
+          "sound": "Tarere",
+          "meaning": "The letters"
+        },
+        {
+          "word": "ստեղծվել",
+          "sound": "steghtsvel",
+          "meaning": "were created"
+        },
+        {
+          "word": "են",
+          "sound": "en",
+          "meaning": "are"
+        },
+        {
+          "word": "Մեսրոպ",
+          "sound": "Mesrop",
+          "meaning": "Mesrop"
+        },
+        {
+          "word": "Մաշտոցի",
+          "sound": "Mashtotsi",
+          "meaning": "Mashtots"
+        },
+        {
+          "word": "կողմից",
+          "sound": "koghmits",
+          "meaning": "by"
+        },
+        {
+          "word": "։",
+          "sound": "։",
+          "meaning": "."
+        },
+        {
+          "word": "Զբոսաշրջիկները",
+          "sound": "Zbosashrjiknere",
+          "meaning": "Tourists"
+        },
+        {
+          "word": "սիրում",
+          "sound": "sirum",
+          "meaning": "love"
+        },
+        {
+          "word": "են",
+          "sound": "en",
+          "meaning": "do"
+        },
+        {
+          "word": "գտնել",
+          "sound": "gtnel",
+          "meaning": "find"
+        },
+        {
+          "word": "իրենց",
+          "sound": "irents",
+          "meaning": "their"
+        },
+        {
+          "word": "անվան",
+          "sound": "anvan",
+          "meaning": "of name"
+        },
+        {
+          "word": "տառը",
+          "sound": "tare",
+          "meaning": "the letter"
+        },
+        {
+          "word": "։",
+          "sound": "։",
+          "meaning": "."
+        }
+      ]
+    },
+    "story8": {
+      "title": "Խաչքարեր — Քարե Խաչեր (Khachkars - Stone Crosses)",
+      "content": [
+        {
+          "word": "Խաչքարը",
+          "sound": "Khatchkare",
+          "meaning": "The khachkar"
+        },
+        {
+          "word": "հայկային",
+          "sound": "haykakan",
+          "meaning": "Armenian"
+        },
+        {
+          "word": "հայկական",
+          "sound": "haykakan",
+          "meaning": "Armenian"
+        },
+        {
+          "word": "արվեստի",
+          "sound": "arvesti",
+          "meaning": "of art"
+        },
+        {
+          "word": "խորհրդանիշն",
+          "sound": "khorhrdanishn",
+          "meaning": "the symbol"
+        },
+        {
+          "word": "է",
+          "sound": "e",
+          "meaning": "is"
+        },
+        {
+          "word": "։",
+          "sound": "։",
+          "meaning": "."
+        },
+        {
+          "word": "Այն",
+          "sound": "Ayn",
+          "meaning": "It"
+        },
+        {
+          "word": "նշանակում",
+          "sound": "nshanakum",
+          "meaning": "means"
+        },
+        {
+          "word": "է",
+          "sound": "e",
+          "meaning": "is"
+        },
+        {
+          "word": "քարե",
+          "sound": "kare",
+          "meaning": "stone"
+        },
+        {
+          "word": "խաչ",
+          "sound": "khatch",
+          "meaning": "cross"
+        },
+        {
+          "word": "։",
+          "sound": "։",
+          "meaning": "."
+        },
+        {
+          "word": "Յուրաքանչյուր",
+          "sound": "Yurakanchyur",
+          "meaning": "Each"
+        },
+        {
+          "word": "խաչքար",
+          "sound": "khatchkar",
+          "meaning": "khachkar"
+        },
+        {
+          "word": "ունի",
+          "sound": "uni",
+          "meaning": "has"
+        },
+        {
+          "word": "տարբեր",
+          "sound": "tarber",
+          "meaning": "different"
+        },
+        {
+          "word": "նախշեր",
+          "sound": "nakhsher",
+          "meaning": "patterns"
+        },
+        {
+          "word": "։",
+          "sound": "։",
+          "meaning": "."
+        },
+        {
+          "word": "Աշխարհում",
+          "sound": "Ashkharhum",
+          "meaning": "In the world"
+        },
+        {
+          "word": "չկան",
+          "sound": "tchkan",
+          "meaning": "do not exist"
+        },
+        {
+          "word": "երկու",
+          "sound": "yerku",
+          "meaning": "two"
+        },
+        {
+          "word": "նույնանման",
+          "sound": "nuynanman",
+          "meaning": "identical"
+        },
+        {
+          "word": "խաչքարեր",
+          "sound": "khatchkarer",
+          "meaning": "khachkars"
+        },
+        {
+          "word": "։",
+          "sound": "։",
+          "meaning": "."
+        }
+      ]
+    },
+    "story9": {
+      "title": "Գառնիի Տաճար (Garni Temple)",
+      "content": [
+        {
+          "word": "Գառնիի",
+          "sound": "Garnii",
+          "meaning": "of Garni"
+        },
+        {
+          "word": "տաճարը",
+          "sound": "tachare",
+          "meaning": "the temple"
+        },
+        {
+          "word": "միակ",
+          "sound": "miak",
+          "meaning": "the only"
+        },
+        {
+          "word": "հելլենիստական",
+          "sound": "hellenistakan",
+          "meaning": "Hellenistic"
+        },
+        {
+          "word": "կառույցն",
+          "sound": "karuytsn",
+          "meaning": "structure"
+        },
+        {
+          "word": "է",
+          "sound": "e",
+          "meaning": "is"
+        },
+        {
+          "word": "։",
+          "sound": "։",
+          "meaning": "."
+        },
+        {
+          "word": "Այն",
+          "sound": "Ayn",
+          "meaning": "It"
+        },
+        {
+          "word": "կառուցվել",
+          "sound": "karutsvel",
+          "meaning": "was built"
+        },
+        {
+          "word": "է",
+          "sound": "e",
+          "meaning": "is"
+        },
+        {
+          "word": "առաջին",
+          "sound": "arajin",
+          "meaning": "1st"
+        },
+        {
+          "word": "դարում",
+          "sound": "darum",
+          "meaning": "century"
+        },
+        {
+          "word": "։",
+          "sound": "։",
+          "meaning": "."
+        },
+        {
+          "word": "Տաճարն",
+          "sound": "Tacharn",
+          "meaning": "The temple"
+        },
+        {
+          "word": "ունի",
+          "sound": "uni",
+          "meaning": "has"
+        },
+        {
+          "word": "քսանչորս",
+          "sound": "ksanchors",
+          "meaning": "24"
+        },
+        {
+          "word": "սյուներ",
+          "sound": "syuner",
+          "meaning": "columns"
+        },
+        {
+          "word": "։",
+          "sound": "։",
+          "meaning": "."
+        },
+        {
+          "word": "Այն",
+          "sound": "Ayn",
+          "meaning": "It"
+        },
+        {
+          "word": "գեղեցիկ",
+          "sound": "geghetsik",
+          "meaning": "beautiful"
+        },
+        {
+          "word": "տեսարան",
+          "sound": "tesaran",
+          "meaning": "view"
+        },
+        {
+          "word": "ունի",
+          "sound": "uni",
+          "meaning": "has"
+        },
+        {
+          "word": "դեպի",
+          "sound": "depi",
+          "meaning": "towards"
+        },
+        {
+          "word": "կիրճը",
+          "sound": "kirtche",
+          "meaning": "the gorge"
+        },
+        {
+          "word": "։",
+          "sound": "։",
+          "meaning": "."
+        }
+      ]
+    },
+    "story10": {
+      "title": "Հայկական Լավաշ (Armenian Lavash)",
+      "content": [
+        {
+          "word": "Լավաշը",
+          "sound": "Lavashe",
+          "meaning": "The lavash"
+        },
+        {
+          "word": "հայկական",
+          "sound": "haykakan",
+          "meaning": "Armenian"
+        },
+        {
+          "word": "ավանդական",
+          "sound": "avandakan",
+          "meaning": "traditional"
+        },
+        {
+          "word": "հացն",
+          "sound": "hatsn",
+          "meaning": "the bread"
+        },
+        {
+          "word": "է",
+          "sound": "e",
+          "meaning": "is"
+        },
+        {
+          "word": "։",
+          "sound": "։",
+          "meaning": "."
+        },
+        {
+          "word": "Այն",
+          "sound": "Ayn",
+          "meaning": "It"
+        },
+        {
+          "word": "թխում",
+          "sound": "tkhum",
+          "meaning": "bake"
+        },
+        {
+          "word": "են",
+          "sound": "en",
+          "meaning": "they"
+        },
+        {
+          "word": "կլոր",
+          "sound": "klor",
+          "meaning": "round"
+        },
+        {
+          "word": "կավե",
+          "sound": "kave",
+          "meaning": "clay"
+        },
+        {
+          "word": "թոնիրի",
+          "sound": "toniri",
+          "meaning": "of tonir oven"
+        },
+        {
+          "word": "մեջ",
+          "sound": "mej",
+          "meaning": "inside"
+        },
+        {
+          "word": "։",
+          "sound": "։",
+          "meaning": "."
+        },
+        {
+          "word": "Լավաշը",
+          "sound": "Lavashe",
+          "meaning": "The lavash"
+        },
+        {
+          "word": "շատ",
+          "sound": "shat",
+          "meaning": "very"
+        },
+        {
+          "word": "բարակ",
+          "sound": "barak",
+          "meaning": "thin"
+        },
+        {
+          "word": "է",
+          "sound": "e",
+          "meaning": "is"
+        },
+        {
+          "word": "և",
+          "sound": "yev",
+          "meaning": "and"
+        },
+        {
+          "word": "համեղ",
+          "sound": "hamegh",
+          "meaning": "tasty"
+        },
+        {
+          "word": "։",
+          "sound": "։",
+          "meaning": "."
+        },
+        {
+          "word": "Այն",
+          "sound": "Ayn",
+          "meaning": "It"
+        },
+        {
+          "word": "կարելի",
+          "sound": "kareli",
+          "meaning": "can"
+        },
+        {
+          "word": "է",
+          "sound": "e",
+          "meaning": "is"
+        },
+        {
+          "word": "պահել",
+          "sound": "pahel",
+          "meaning": "keep"
+        },
+        {
+          "word": "երկար",
+          "sound": "yerkar",
+          "meaning": "long"
+        },
+        {
+          "word": "ժամանակ",
+          "sound": "zhamanak",
+          "meaning": "time"
+        },
+        {
+          "word": "։",
+          "sound": "։",
+          "meaning": "."
+        }
+      ]
+    },
+    "story11": {
+      "title": "Խոր Վիրապ — Խորը Փոս (Khor Virap - The Deep Pit)",
+      "content": [
+        {
+          "word": "Խոր",
+          "sound": "Khor",
+          "meaning": "Deep"
+        },
+        {
+          "word": "Վիրապը",
+          "sound": "Virape",
+          "meaning": "Virap"
+        },
+        {
+          "word": "նշանակում",
+          "sound": "nshanakum",
+          "meaning": "means"
+        },
+        {
+          "word": "է",
+          "sound": "e",
+          "meaning": "is"
+        },
+        {
+          "word": "խորը",
+          "sound": "khore",
+          "meaning": "deep"
+        },
+        {
+          "word": "փոս",
+          "sound": "pos",
+          "meaning": "dungeon"
+        },
+        {
+          "word": "։",
+          "sound": "։",
+          "meaning": "."
+        },
+        {
+          "word": "Այստեղ",
+          "sound": "Aystegh",
+          "meaning": "Here"
+        },
+        {
+          "word": "բանտարկված",
+          "sound": "bantarkvats",
+          "meaning": "imprisoned"
+        },
+        {
+          "word": "էր",
+          "sound": "er",
+          "meaning": "was"
+        },
+        {
+          "word": "Գրիգոր",
+          "sound": "Grigor",
+          "meaning": "Gregory"
+        },
+        {
+          "word": "Լուսավորիչը",
+          "sound": "Lusavoritche",
+          "meaning": "the Illuminator"
+        },
+        {
+          "word": "։",
+          "sound": "։",
+          "meaning": "."
+        },
+        {
+          "word": "Այն",
+          "sound": "Ayn",
+          "meaning": "It"
+        },
+        {
+          "word": "գտնվում",
+          "sound": "gtnvum",
+          "meaning": "is located"
+        },
+        {
+          "word": "է",
+          "sound": "e",
+          "meaning": "is"
+        },
+        {
+          "word": "Արարատ",
+          "sound": "Ararat",
+          "meaning": "Ararat"
+        },
+        {
+          "word": "լեռան",
+          "sound": "leran",
+          "meaning": "mountain"
+        },
+        {
+          "word": "մոտ",
+          "sound": "mot",
+          "meaning": "near"
+        },
+        {
+          "word": "։",
+          "sound": "։",
+          "meaning": "."
+        },
+        {
+          "word": "Այժմ",
+          "sound": "Ayzhm",
+          "meaning": "Now"
+        },
+        {
+          "word": "այն",
+          "sound": "ayn",
+          "meaning": "it"
+        },
+        {
+          "word": "կարևոր",
+          "sound": "karevior",
+          "meaning": "important"
+        },
+        {
+          "word": "ուխտատեղի",
+          "sound": "ukhtateghi",
+          "meaning": "pilgrimage site"
+        },
+        {
+          "word": "է",
+          "sound": "e",
+          "meaning": "is"
+        },
+        {
+          "word": "։",
+          "sound": "։",
+          "meaning": "."
+        }
+      ]
+    },
+    "story12": {
+      "title": "Վարդավար — Ջրի Տոն (Vardavar - Summer Water Festival)",
+      "content": [
+        {
+          "word": "Վարդավարը",
+          "sound": "Vardavare",
+          "meaning": "Vardavar"
+        },
+        {
+          "word": "Հայաստանի",
+          "sound": "Hayastani",
+          "meaning": "of Armenia"
+        },
+        {
+          "word": "ամենաուրախ",
+          "sound": "amenaurakh",
+          "meaning": "most joyful"
+        },
+        {
+          "word": "տոնն",
+          "sound": "tonn",
+          "meaning": "the holiday"
+        },
+        {
+          "word": "է",
+          "sound": "e",
+          "meaning": "is"
+        },
+        {
+          "word": "։",
+          "sound": "։",
+          "meaning": "."
+        },
+        {
+          "word": "Այդ",
+          "sound": "Ayd",
+          "meaning": "That"
+        },
+        {
+          "word": "օրը",
+          "sound": "ore",
+          "meaning": "day"
+        },
+        {
+          "word": "մարդիկ",
+          "sound": "mardik",
+          "meaning": "people"
+        },
+        {
+          "word": "ջուր",
+          "sound": "jur",
+          "meaning": "water"
+        },
+        {
+          "word": "են",
+          "sound": "en",
+          "meaning": "do"
+        },
+        {
+          "word": "լցնում",
+          "sound": "ltsnum",
+          "meaning": "pour"
+        },
+        {
+          "word": "միմյանց",
+          "sound": "mimyants",
+          "meaning": "on each other"
+        },
+        {
+          "word": "վրա",
+          "sound": "vra",
+          "meaning": "on"
+        },
+        {
+          "word": "։",
+          "sound": "։",
+          "meaning": "."
+        },
+        {
+          "word": "Ոչ",
+          "sound": "Voch",
+          "meaning": "No"
+        },
+        {
+          "word": "ոք",
+          "sound": "ok",
+          "meaning": "one"
+        },
+        {
+          "word": "չի",
+          "sound": "tchi",
+          "meaning": "does not"
+        },
+        {
+          "word": "բարկանում",
+          "sound": "barkanum",
+          "meaning": "get angry"
+        },
+        {
+          "word": "թրջվելուց",
+          "sound": "trjveluts",
+          "meaning": "from getting wet"
+        },
+        {
+          "word": "։",
+          "sound": "։",
+          "meaning": "."
+        },
+        {
+          "word": "Տոնը",
+          "sound": "Tone",
+          "meaning": "The festival"
+        },
+        {
+          "word": "խորհրդանշում",
+          "sound": "khorhrdanshum",
+          "meaning": "symbolizes"
+        },
+        {
+          "word": "մաքրություն",
+          "sound": "makrutyun",
+          "meaning": "purity"
+        },
+        {
+          "word": "։",
+          "sound": "։",
+          "meaning": "."
+        }
+      ]
+    },
+    "story13": {
+      "title": "Հայկական Դուդուկ (Armenian Duduk)",
+      "content": [
+        {
+          "word": "Դուդուկը",
+          "sound": "Duduke",
+          "meaning": "The duduk"
+        },
+        {
+          "word": "ավանդական",
+          "sound": "avandakan",
+          "meaning": "traditional"
+        },
+        {
+          "word": "փողային",
+          "sound": "poghayin",
+          "meaning": "wind"
+        },
+        {
+          "word": "գործիք",
+          "sound": "gortsik",
+          "meaning": "instrument"
+        },
+        {
+          "word": "է",
+          "sound": "e",
+          "meaning": "is"
+        },
+        {
+          "word": "։",
+          "sound": "։",
+          "meaning": "."
+        },
+        {
+          "word": "Այն",
+          "sound": "Ayn",
+          "meaning": "It"
+        },
+        {
+          "word": "պատրաստվում",
+          "sound": "patrastvum",
+          "meaning": "is made"
+        },
+        {
+          "word": "է",
+          "sound": "e",
+          "meaning": "is"
+        },
+        {
+          "word": "ծիրանի",
+          "sound": "tsirani",
+          "meaning": "apricot"
+        },
+        {
+          "word": "փայտից",
+          "sound": "paytits",
+          "meaning": "from wood"
+        },
+        {
+          "word": "։",
+          "sound": "։",
+          "meaning": "."
+        },
+        {
+          "word": "Դուդուկի",
+          "sound": "Duduki",
+          "meaning": "of Duduk"
+        },
+        {
+          "word": "ձայնը",
+          "sound": "dzayne",
+          "meaning": "the sound"
+        },
+        {
+          "word": "շատ",
+          "sound": "shat",
+          "meaning": "very"
+        },
+        {
+          "word": "մելանխոլիկ",
+          "sound": "melankholik",
+          "meaning": "melancholic"
+        },
+        {
+          "word": "է",
+          "sound": "e",
+          "meaning": "is"
+        },
+        {
+          "word": "և",
+          "sound": "yev",
+          "meaning": "and"
+        },
+        {
+          "word": "խորհրդավոր",
+          "sound": "khorhrdavor",
+          "meaning": "mysterious"
+        },
+        {
+          "word": "։",
+          "sound": "։",
+          "meaning": "."
+        },
+        {
+          "word": "ՅՈՒՆԵՍԿՕ-ն",
+          "sound": "UNESCO-n",
+          "meaning": "UNESCO"
+        },
+        {
+          "word": "այն",
+          "sound": "ayn",
+          "meaning": "it"
+        },
+        {
+          "word": "ճանաչել",
+          "sound": "tchanachel",
+          "meaning": "recognized"
+        },
+        {
+          "word": "է",
+          "sound": "e",
+          "meaning": "has"
+        },
+        {
+          "word": "որպես",
+          "sound": "vorpes",
+          "meaning": "as"
+        },
+        {
+          "word": "գլուխգործոց",
+          "sound": "glukhgortsots",
+          "meaning": "masterpiece"
+        },
+        {
+          "word": "։",
+          "sound": "։",
+          "meaning": "."
+        }
+      ]
+    },
+    "story14": {
+      "title": "Մատենադարան — Հին Ձեռագրեր (Matenadaran)",
+      "content": [
+        {
+          "word": "Մատենադարանը",
+          "sound": "Matenadarane",
+          "meaning": "The Matenadaran"
+        },
+        {
+          "word": "հին",
+          "sound": "hin",
+          "meaning": "old"
+        },
+        {
+          "word": "ձեռագրերի",
+          "sound": "dzeragreri",
+          "meaning": "of manuscripts"
+        },
+        {
+          "word": "թանգարան",
+          "sound": "tangaran",
+          "meaning": "museum"
+        },
+        {
+          "word": "է",
+          "sound": "e",
+          "meaning": "is"
+        },
+        {
+          "word": "Երևանում",
+          "sound": "Yerevanum",
+          "meaning": "in Yerevan"
+        },
+        {
+          "word": "։",
+          "sound": "։",
+          "meaning": "."
+        },
+        {
+          "word": "Այնտեղ",
+          "sound": "Ayntegh",
+          "meaning": "There"
+        },
+        {
+          "word": "պահվում",
+          "sound": "pahvum",
+          "meaning": "are kept"
+        },
+        {
+          "word": "են",
+          "sound": "en",
+          "meaning": "are"
+        },
+        {
+          "word": "հազարավոր",
+          "sound": "hazaravor",
+          "meaning": "thousands of"
+        },
+        {
+          "word": "հայերեն",
+          "sound": "hayeren",
+          "meaning": "Armenian"
+        },
+        {
+          "word": "մատյաններ",
+          "sound": "matyanner",
+          "meaning": "codices"
+        },
+        {
+          "word": "։",
+          "sound": "։",
+          "meaning": "."
+        },
+        {
+          "word": "Այն",
+          "sound": "Ayn",
+          "meaning": "It"
+        },
+        {
+          "word": "կրում",
+          "sound": "krum",
+          "meaning": "bears"
+        },
+        {
+          "word": "է",
+          "sound": "e",
+          "meaning": "is"
+        },
+        {
+          "word": "Մեսրոպ",
+          "sound": "Mesrop",
+          "meaning": "Mesrop"
+        },
+        {
+          "word": "Մաշտոցի",
+          "sound": "Mashtotsi",
+          "meaning": "of Mashtots"
+        },
+        {
+          "word": "անունը",
+          "sound": "anune",
+          "meaning": "the name"
+        },
+        {
+          "word": "։",
+          "sound": "։",
+          "meaning": "."
+        },
+        {
+          "word": "Գիտնականները",
+          "sound": "Gitnakannere",
+          "meaning": "Scientists"
+        },
+        {
+          "word": "գալիս",
+          "sound": "galis",
+          "meaning": "come"
+        },
+        {
+          "word": "են",
+          "sound": "en",
+          "meaning": "do"
+        },
+        {
+          "word": "այստեղ",
+          "sound": "aystegh",
+          "meaning": "here"
+        },
+        {
+          "word": "ուսումնասիրելու",
+          "sound": "usumnasirelu",
+          "meaning": "to study"
+        },
+        {
+          "word": "։",
+          "sound": "։",
+          "meaning": "."
+        }
+      ]
+    },
+    "story15": {
+      "title": "Հայկական Գորգ (Armenian Carpet Weaving)",
+      "content": [
+        {
+          "word": "Հայկական",
+          "sound": "Haykakan",
+          "meaning": "Armenian"
+        },
+        {
+          "word": "գորգագործությունը",
+          "sound": "gorgagortsutyune",
+          "meaning": "carpet weaving"
+        },
+        {
+          "word": "ունի",
+          "sound": "uni",
+          "meaning": "has"
+        },
+        {
+          "word": "հազարամյա",
+          "sound": "hazaramyak",
+          "meaning": "millenary"
+        },
+        {
+          "word": "հազարամյա",
+          "sound": "hazaramya",
+          "meaning": "millennial"
+        },
+        {
+          "word": "պատմություն",
+          "sound": "patmutyun",
+          "meaning": "history"
+        },
+        {
+          "word": "։",
+          "sound": "։",
+          "meaning": "."
+        },
+        {
+          "word": "Գորգերը",
+          "sound": "Gorgere",
+          "meaning": "The carpets"
+        },
+        {
+          "word": "զարդարված",
+          "sound": "zardarvats",
+          "meaning": "decorated"
+        },
+        {
+          "word": "են",
+          "sound": "en",
+          "meaning": "are"
+        },
+        {
+          "word": "երկրաչափական",
+          "sound": "yerkratchapakan",
+          "meaning": "geometrical"
+        },
+        {
+          "word": "նախշերով",
+          "sound": "nakhsherov",
+          "meaning": "with patterns"
+        },
+        {
+          "word": "։",
+          "sound": "։",
+          "meaning": "."
+        },
+        {
+          "word": "Կարմիր",
+          "sound": "Karmir",
+          "meaning": "Red"
+        },
+        {
+          "word": "գույնը",
+          "sound": "guyne",
+          "meaning": "the color"
+        },
+        {
+          "word": "ստանում",
+          "sound": "stanum",
+          "meaning": "obtain"
+        },
+        {
+          "word": "են",
+          "sound": "en",
+          "meaning": "they"
+        },
+        {
+          "word": "որդան",
+          "sound": "vordan",
+          "meaning": "vordan"
+        },
+        {
+          "word": "կարմիր",
+          "sound": "karmir",
+          "meaning": "red cochineal"
+        },
+        {
+          "word": "ներկից",
+          "sound": "nerkits",
+          "meaning": "dye"
+        },
+        {
+          "word": "։",
+          "sound": "։",
+          "meaning": "."
+        },
+        {
+          "word": "Հայկական",
+          "sound": "Haykakan",
+          "meaning": "Armenian"
+        },
+        {
+          "word": "գորգը",
+          "sound": "gorge",
+          "meaning": "the carpet"
+        },
+        {
+          "word": "տան",
+          "sound": "tan",
+          "meaning": "of house"
+        },
+        {
+          "word": "հարստությունն",
+          "sound": "harstutyunn",
+          "meaning": "the wealth"
+        },
+        {
+          "word": "էր",
+          "sound": "er",
+          "meaning": "was"
+        },
+        {
+          "word": "։",
+          "sound": "։",
+          "meaning": "."
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ArmenianFlow — Send Feedback</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="manifest" href="manifest.json">
+  <meta name="theme-color" content="#eab308">
+  <style>
+    .contact-card {
+      margin-top: 15px;
+    }
+    .contact-group {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      margin-bottom: 16px;
+      text-align: left;
+    }
+    .contact-group label {
+      font-size: 14px;
+      font-weight: 600;
+      color: var(--text-primary);
+    }
+    .contact-status {
+      margin-top: 16px;
+      font-size: 14px;
+      font-weight: bold;
+    }
+  </style>
+</head>
+
+<body>
+
+  <button class="back-btn" onclick="location.href='index.html'">← Back Dashboard</button>
+
+  <div class="container">
+    <div style="margin-bottom: 20px; text-align: left;">
+      <h1>Send Feedback 📩</h1>
+      <p>Have suggestions, questions, or encountered a bug? Submit your feedback directly to us!</p>
+    </div>
+
+    <!-- Contact Form Card -->
+    <div class="glass-card contact-card">
+      <form id="contactForm">
+        <div class="contact-group">
+          <label for="name">Your Name</label>
+          <input type="text" id="name" placeholder="Enter your name" required>
+        </div>
+
+        <div class="contact-group">
+          <label for="email">Your Email</label>
+          <input type="email" id="email" placeholder="username@example.com" required>
+        </div>
+
+        <div class="contact-group">
+          <label for="message">Feedback Message</label>
+          <textarea id="message" rows="5" placeholder="Type your suggestion or bug details here..." required></textarea>
+        </div>
+
+        <button type="submit" id="btnSubmitContact" class="btn">Send Message 🚀</button>
+      </form>
+      
+      <div id="status" class="contact-status"></div>
+    </div>
+  </div>
+
+  <!-- EmailJS integration -->
+  <script src="https://cdn.jsdelivr.net/npm/emailjs-com@3/dist/email.min.js"></script>
+  <script>
+    (function(){
+      emailjs.init("WOOkqRSQ0vMflbWWI");
+    })();
+  </script>
+  
+  <script src="progress.js"></script>
+  <script src="config.js"></script>
+  <script src="layout.js"></script>
+  <script src="contact.js"></script>
+</body>
+</html>

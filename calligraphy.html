@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ArmenianFlow — Calligraphy Practice</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="manifest" href="manifest.json">
+  <meta name="theme-color" content="#eab308">
+  <style>
+    .stroke-arrows-overlay {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      z-index: 1;
+      pointer-events: none;
+      transition: opacity var(--transition-fast);
+    }
+    .guide-toggle-container {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin: 15px 0;
+      padding: 10px 16px;
+      background: var(--bg-accent);
+      border-radius: var(--radius-md);
+    }
+    .stroke-selector {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 15px;
+      justify-content: center;
+    }
+    .stroke-selector-btn {
+      width: 50px;
+      height: 50px;
+      font-family: var(--font-arm);
+      font-size: 20px;
+      font-weight: bold;
+      border-radius: 50%;
+      border: 1px solid var(--border-color);
+      background: var(--bg-secondary);
+      color: var(--text-primary);
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: all var(--transition-fast);
+      padding: 0;
+      margin: 0;
+    }
+    .stroke-selector-btn.active, .stroke-selector-btn:hover {
+      background: var(--color-primary);
+      color: #0b0f19;
+      border-color: var(--color-primary);
+    }
+    body.light-theme .stroke-selector-btn.active, body.light-theme .stroke-selector-btn:hover {
+      color: white;
+    }
+    .stroke-steps-box {
+      text-align: left;
+      background: var(--bg-accent);
+      padding: 14px;
+      border-radius: var(--radius-md);
+      margin-bottom: 15px;
+      border-left: 3px solid var(--color-secondary);
+    }
+  </style>
+</head>
+
+<body>
+
+  <button class="back-btn" onclick="location.href='index.html'">← Back Dashboard</button>
+
+  <div class="container">
+    <div style="margin-bottom: 20px; text-align: left;">
+      <h1>Armenian Calligraphy ✍️</h1>
+      <p>Learn the precise brush stroke directions for core Armenian letters.</p>
+    </div>
+
+    <!-- Letter Selector Circles -->
+    <div class="glass-card">
+      <h3>Select a Letter to Practice:</h3>
+      <div class="stroke-selector">
+        <button class="stroke-selector-btn active" data-char="Ա">Ա</button>
+        <button class="stroke-selector-btn" data-char="Բ">Բ</button>
+        <button class="stroke-selector-btn" data-char="Գ">Գ</button>
+        <button class="stroke-selector-btn" data-char="Դ">Դ</button>
+        <button class="stroke-selector-btn" data-char="Ե">Ե</button>
+      </div>
+
+      <!-- Stroke Step Explanations -->
+      <div class="stroke-steps-box">
+        <h4 style="color: var(--color-secondary); margin-bottom: 6px;" id="strokeTitle">Ա — Stroke Guide</h4>
+        <p id="strokeInstructions" style="font-size: 13px; color: var(--text-primary);">
+          1. Start at the top left and draw a downward loop curve.
+          <br>
+          2. Start at the top right and draw a downward vertical stroke.
+        </p>
+      </div>
+
+      <!-- Calligraphy Canvas -->
+      <div class="canvas-wrapper" id="calCanvasFrame">
+        <!-- SVG stroke arrows guide outline overlay -->
+        <svg class="stroke-arrows-overlay" id="guidelineArrows" viewBox="0 0 100 100">
+          <!-- Dynamically loaded helper paths / arrows -->
+        </svg>
+        <div class="tracing-guide" id="calGuidance" style="opacity: 0.15;">Ա</div>
+        <canvas id="calligraphyCanvas" width="380" height="380"></canvas>
+      </div>
+
+      <!-- Controls & Guide Toggle -->
+      <div class="guide-toggle-container">
+        <span style="font-size: 14px; font-weight: 600; color: var(--text-primary);">Show Stroke Guide Arrows</span>
+        <input type="checkbox" id="chkToggleGuides" checked style="width: auto; cursor: pointer;">
+      </div>
+
+      <div class="canvas-controls">
+        <button id="btnClearCal" class="secondary-btn"><span class="nav-icon">🧹</span> Clear Brush</button>
+        <button id="btnPlaySoundCal" class="btn"><span class="nav-icon">🔊</span> Pronounce</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="progress.js"></script>
+  <script src="config.js"></script>
+  <script src="layout.js"></script>
+  <script src="calligraphy.js"></script>
+</body>
+</html>

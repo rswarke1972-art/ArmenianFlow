@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ArmenianFlow — Story Reader</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="manifest" href="manifest.json">
+  <meta name="theme-color" content="#eab308">
+  <style>
+    .story-text-display {
+      line-height: 2.2;
+      font-size: 22px;
+      text-align: justify;
+    }
+  </style>
+</head>
+
+<body>
+
+  <button class="back-btn" onclick="location.href='stories.html'">← Back Stories</button>
+
+  <div class="container">
+    <div style="margin-bottom: 20px; text-align: left;">
+      <h1 id="storyTitleDisplay">Story Loading...</h1>
+      <p style="font-size: 13px;">Tap any word to see the transliteration sound, English definition, and play audio.</p>
+    </div>
+
+    <!-- Story Text Block -->
+    <div class="story-viewer-content story-text-display" id="storyTextContainer">
+      <!-- Words rendered dynamically -->
+    </div>
+
+    <!-- Word Definition Popup Drawer / Tooltip -->
+    <div class="word-tooltip-card" id="definitionPopup" style="display: none;">
+      <div style="display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 8px;">
+        <span id="popupWord" class="tooltip-title">արև</span>
+        <button id="btnClosePopup" style="width: auto; padding: 4px 8px; font-size: 14px; margin: 0; background: var(--bg-accent); color: var(--text-primary);">✕</button>
+      </div>
+      <div id="popupPronounce" class="tooltip-sound">arev</div>
+      <div id="popupMeaning" class="tooltip-meaning">sun</div>
+      
+      <button id="btnSpeakPopupWord" class="btn btn-secondary" style="margin-top: 12px; padding: 8px 16px; font-size: 13px;"><span class="nav-icon">🔊</span> Speak Word</button>
+    </div>
+
+    <!-- Story Completion Button -->
+    <div style="margin-top: 30px; margin-bottom: 50px;">
+      <button id="btnCompleteStory" class="btn"><span class="nav-icon">✓</span> Mark Story as Read</button>
+    </div>
+  </div>
+
+  <script src="progress.js"></script>
+  <script src="config.js"></script>
+  <script src="layout.js"></script>
+  <script src="storyViewer.js"></script>
+</body>
+</html>
